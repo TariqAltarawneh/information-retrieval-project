@@ -1,0 +1,288 @@
+id,arxiv_id,title,grade,phase1_rank,learned_rank,bm25_full,dense_full,bm25_field,dense_title,char_ngram,title_overlap,abstract_overlap,body_overlap,bigram_match,length_ratio,doc_length
+K1,2401.08429v1,"Machine Translation with Large Language Models: Prompt Engineering for Persian, English, and Russian Directions",0,8,47,0.042,1.176,-0.127,1.21,0.865,0.21,0.138,0.018,0.455,0.025,-0.013
+K1,2403.19142v1,A Tulu Resource for Machine Translation,2,5,6,0.043,1.291,-0.766,1.732,2.704,0.346,0.371,0.018,1.163,-0.053,-0.002
+K1,2306.07414v1,Textual Augmentation Techniques Applied to Low Resource Machine Translation: Case of Swahili,2,2,3,0.044,1.561,-0.761,1.874,3.397,0.481,0.371,0.018,1.87,0.015,0.027
+K1,2409.02712v1,A Data Selection Approach for Enhancing Low Resource Machine Translation Using Cross-Lingual Sentence Representations,2,1,1,0.044,2.068,-0.768,2.188,3.081,0.481,0.371,0.018,1.87,0.029,0.042
+K1,2404.13813v1,From LLM to NMT: Advancing Low-Resource Machine Translation with Claude,2,6,4,0.044,1.049,-0.753,1.736,2.629,0.481,0.371,0.018,1.87,0.009,-0.02
+K1,2303.16104v1,Hallucinations in Large Multilingual Translation Models,0,7,20,0.044,1.098,-0.401,1.405,2.02,0.075,0.255,0.018,0.455,-0.053,-0.049
+K1,2407.16470v3,Machine Translation Hallucination Detection for Low and High Resource Languages using Large Language Models,1,33,8,0.04,0.689,-0.643,2.199,2.272,0.481,0.371,0.018,1.163,0.025,-0.009
+K1,2304.07869v2,Neural Machine Translation For Low Resource Languages,2,3,2,0.044,1.611,-0.754,2.747,3.236,0.481,0.371,0.018,1.163,-0.034,0.03
+K1,2405.08997v2,LLM-Assisted Rule Based Machine Translation for Low/No-Resource Languages,2,39,9,0.042,0.347,-0.643,2.321,2.291,0.481,0.371,0.018,1.163,0.009,-0.009
+K1,2307.12835v1,Joint Dropout: Improving Generalizability in Low-Resource Neural Machine Translation through Phrase Pair Variables,2,9,10,0.044,1.045,-0.725,1.816,2.089,0.481,0.371,0.018,1.163,0.025,0.01
+K1,2408.03119v1,Evaluating the Translation Performance of Large Language Models Based on Euas-20,0,4,15,0.042,1.779,-0.184,1.368,1.806,0.075,0.138,0.018,0.455,0.015,0.026
+K1,2404.02392v1,Low-resource neural machine translation with morphological modeling,2,18,7,0.042,0.831,-0.756,2.142,2.513,0.481,0.371,0.018,1.163,-0.019,-0.002
+K1,2309.13222v1,Hindi to English: Transformer-Based Neural Machine Translation,2,10,5,0.04,1.327,-0.497,1.817,2.389,0.21,0.371,0.018,1.163,-0.019,0.047
+K2,2401.07510v3,Developing ChatGPT for Biology and Medicine: A Complete Review of Biomedical Question Answering,2,2,3,0.121,2.017,-0.477,2.528,2.19,0.187,0.141,-0.044,-0.002,0.011,-0.014
+K2,2402.17887v4,JMLR: Joint Medical LLM and Retrieval Training for Enhancing Reasoning and Professional Question Answering Capability,2,6,10,0.098,1.82,-0.323,1.461,1.533,-0.014,0.141,-0.044,-0.002,0.015,-0.011
+K2,2304.14454v3,PMC-LLaMA: Towards Building Open-source Language Models for Medicine,2,5,11,0.108,1.563,-0.402,1.465,1.833,-0.014,0.141,-0.044,-0.002,0.001,-0.004
+K2,2308.04028v1,Top K Relevant Passage Retrieval for Biomedical Question Answering,2,1,2,0.117,2.197,-1.026,1.622,3.741,0.187,0.358,-0.044,-0.002,-0.004,0.016
+K2,2407.14000v1,Clinical Reading Comprehension with Encoder-Decoder Models Enhanced by Direct Preference Optimization,2,22,6,0.076,0.722,-0.769,1.612,2.38,0.187,0.358,-0.044,0.924,0.008,-0.0
+K2,2406.06573v2,MedFuzz: Exploring the Robustness of Large Language Models in Medical Question Answering,2,13,8,0.078,1.508,-0.32,1.739,1.866,-0.014,0.141,-0.044,-0.002,0.008,-0.008
+K2,2303.10328v1,Revisiting Automatic Question Summarization Evaluation in the Biomedical Domain,2,21,1,0.064,1.227,-0.866,2.613,3.895,0.187,0.358,-0.019,-0.002,-0.004,0.012
+K2,2306.04328v1,IUTEAM1 at MEDIQA-Chat 2023: Is simple fine tuning effective for multilayer summarization of clinical conversations?,2,12,5,0.052,2.132,-0.54,2.095,1.476,0.187,0.358,-0.019,-0.002,0.017,0.023
+K2,2306.17384v1,SummQA at MEDIQA-Chat 2023:In-Context Learning with GPT-4 for Medical Summarization,2,7,9,0.101,1.806,0.048,2.051,0.904,-0.014,-0.077,-0.044,-0.002,0.013,0.002
+K2,2306.05317v1,CUED at ProbSum 2023: Hierarchical Ensemble of Summarization Models,2,4,4,0.111,1.938,0.048,1.327,2.59,-0.014,-0.077,-0.044,-0.002,-0.004,0.008
+K2,2408.12095v2,uMedSum: A Unified Framework for Advancing Medical Abstractive Summarization,2,10,21,0.093,1.245,0.048,1.74,0.522,-0.014,-0.077,-0.044,-0.002,-0.004,-0.007
+K2,2407.04125v2,Query-Guided Self-Supervised Summarization of Nursing Notes,2,9,19,0.106,1.452,-0.68,0.991,1.841,-0.014,0.358,-0.044,-0.002,-0.01,-0.011
+K2,2310.18354v1,"A Review of Reinforcement Learning for Natural Language Processing, and Applications in Healthcare",1,3,15,0.115,1.923,-0.024,1.626,0.445,-0.014,0.141,-0.044,-0.002,0.011,-0.009
+K2,2406.13934v1,Reasoning Like a Doctor: Improving Medical Dialogue Systems via Diagnostic Reasoning Process Alignment,2,28,7,0.047,0.848,0.048,1.947,2.411,-0.014,-0.077,-0.019,-0.002,0.011,-0.012
+K2,2405.10630v1,"Medical Dialogue: A Survey of Categories, Methods, Evaluation and Challenges",2,8,17,0.113,1.354,0.048,1.743,1.016,-0.014,-0.077,-0.044,-0.002,0.001,-0.015
+K3,2311.07509v1,A Benchmark to Understand the Role of Knowledge Graphs on Large Language Model's Accuracy for Question Answering on Enterprise SQL Databases,2,21,8,0.057,0.561,-0.829,1.697,3.766,0.264,0.376,0.028,0.765,0.036,-0.031
+K3,2406.02110v1,UniOQA: A Unified Framework for Knowledge Graph Question Answering with Large Language Models,2,9,3,0.057,1.079,-0.78,2.544,2.888,0.367,0.376,0.028,1.216,0.016,-0.003
+K3,2307.16214v1,Question Answering with Deep Neural Networks for Semi-Structured Heterogeneous Genealogical Knowledge Graphs,2,4,11,0.058,1.215,-0.596,2.081,2.781,0.264,0.376,0.028,0.314,0.016,-0.036
+K3,2305.14211v1,Towards Graph-hop Retrieval and Reasoning in Complex Question Answering over Textual Database,1,16,6,0.054,0.943,-0.858,2.537,3.61,0.264,0.376,0.028,0.314,0.016,-0.021
+K3,2303.13351v3,DBLP-QuAD: A Question Answering Dataset over the DBLP Scholarly Knowledge Graph,2,10,12,0.055,1.138,-0.828,0.933,3.365,0.367,0.376,0.028,0.765,0.012,0.011
+K3,2308.04800v1,ADMUS: A Progressive Question Answering Framework Adaptable to Multiple Knowledge Sources,2,1,15,0.056,1.684,-0.395,1.621,2.18,0.264,0.256,0.028,0.314,0.007,0.031
+K3,2409.19753v4,CoTKR: Chain-of-Thought Enhanced Knowledge Rewriting for Complex Knowledge Graph Question Answering,2,6,1,0.057,1.201,-0.768,2.036,3.405,0.367,0.376,0.028,1.216,0.016,-0.025
+K3,2305.05936v1,Multi-hop Commonsense Knowledge Injection Framework for Zero-Shot Commonsense Question Answering,1,2,10,0.057,1.526,-0.376,1.924,2.55,0.264,0.256,0.028,0.314,0.012,0.006
+K3,2402.17333v1,Unsupervised multiple choices question answering via universal corpus,0,5,9,0.055,1.802,-0.336,1.936,2.42,0.161,0.256,0.028,0.314,-0.015,0.031
+K3,2311.02956v1,In-Context Learning for Knowledge Base Question Answering for Unmanned Systems based on Large Language Models,2,14,5,0.054,1.065,-0.739,2.132,3.3,0.264,0.376,0.028,0.765,0.025,0.019
+K3,2402.11542v2,Question Answering Over Spatio-Temporal Knowledge Graph,2,7,7,0.056,1.227,-0.722,2.027,2.675,0.367,0.376,0.028,1.216,-0.026,-0.017
+K3,2401.01711v1,Evaluating Large Language Models in Semantic Parsing for Conversational Question Answering over Knowledge Graphs,2,12,4,0.053,1.279,-0.732,2.439,2.956,0.264,0.376,0.028,0.765,0.019,0.003
+K3,2305.15932v5,BUCA: A Binary Classification Approach to Unsupervised Commonsense Question Answering,0,8,13,0.055,1.246,-0.568,1.528,2.544,0.161,0.376,0.028,0.765,0.001,0.008
+K3,2305.18742v1,Graph Reasoning for Question Answering with Triplet Retrieval,2,3,2,0.057,1.525,-0.724,2.685,3.311,0.264,0.376,0.028,0.314,-0.015,0.02
+K4,2310.10981v3,Instructive Dialogue Summarization with Query Aggregations,2,14,10,0.269,0.754,-0.344,2.047,2.471,0.192,0.138,-0.026,-0.015,-0.023,-0.043
+K4,2305.05280v2,VCSUM: A Versatile Chinese Meeting Summarization Dataset,2,1,1,0.32,1.525,-0.906,1.056,3.49,0.192,0.138,-0.026,0.959,-0.015,-0.006
+K4,2312.04843v1,FREDSum: A Dialogue Summarization Corpus for French Political Debates,2,9,16,0.285,0.981,-0.327,0.789,2.213,0.192,0.138,-0.026,-0.015,-0.003,-0.008
+K4,2305.15894v1,Private Meeting Summarization Without Performance Loss,2,4,5,0.312,1.052,-0.927,1.118,3.157,0.192,0.138,-0.026,0.959,-0.023,0.049
+K4,2402.16986v1,Long Dialog Summarization: An Analysis,2,8,7,0.254,1.569,-0.106,2.375,1.623,0.071,0.042,-0.026,-0.015,-0.035,0.051
+K4,2402.06907v1,Investigating Consistency in Query-Based Meeting Summarization: A Comparative Study of Different Embedding Methods,2,5,3,0.303,1.247,-0.859,1.299,3.185,0.192,0.138,-0.006,0.959,0.011,0.044
+K4,2305.11231v2,Recent Trends in Unsupervised Summarization,0,10,23,0.289,0.855,-0.094,1.493,0.998,0.071,0.042,-0.026,-0.015,-0.035,-0.049
+K4,2305.07988v2,Reconstruct Before Summarize: An Efficient Two-Step Framework for Condensing and Summarizing Meeting Transcripts,2,6,8,0.309,1.08,-0.843,1.046,2.87,0.071,0.138,-0.026,0.959,0.011,-0.01
+K4,2310.10285v1,Multi-Stage Pre-training Enhanced by ChatGPT for Multi-Scenario Multi-Domain Dialogue Summarization,2,7,6,0.276,1.363,-0.334,1.965,2.264,0.192,0.138,-0.026,-0.015,0.011,-0.032
+K4,2406.14709v1,Factual Dialogue Summarization via Learning from Large Language Models,2,11,9,0.259,1.035,-0.273,2.359,1.83,0.192,0.138,-0.026,-0.015,-0.003,-0.009
+K4,2405.11055v3,Leveraging Discourse Structure for Extractive Meeting Summarization,2,3,4,0.31,1.145,-0.814,1.636,2.887,0.192,0.138,-0.026,0.959,-0.015,-0.015
+K4,2311.04292v1,Aspect-based Meeting Transcript Summarization: A Two-Stage Approach with Weak Supervision on Sentence Classification,2,2,2,0.32,1.351,-0.896,1.133,3.392,0.192,0.138,-0.026,0.959,0.013,-0.013
+K5,2405.12669v2,"A Survey on Multi-modal Machine Translation: Tasks, Methods and Challenges",2,3,15,0.082,1.481,-0.013,1.699,1.272,-0.084,0.053,0.024,-0.446,0.006,-0.074
+K5,2306.07198v1,A Survey of Vision-Language Pre-training from the Lens of Multimodal Machine Translation,2,1,1,0.086,1.648,-0.97,2.637,3.651,0.489,0.326,0.024,1.483,0.017,0.018
+K5,2403.03045v1,Adding Multimodal Capabilities to a Text-only Translation Model,2,2,5,0.082,1.637,-0.584,2.36,2.474,0.107,0.189,0.024,-0.446,-0.005,-0.019
+K5,2403.03014v1,The Case for Evaluating Multimodal Translation Models on Text Datasets,2,5,4,0.077,1.77,-0.403,2.424,2.198,0.298,0.189,0.024,-0.446,0.001,0.057
+K5,2403.19454v1,JDocQA: Japanese Document Question Answering Dataset for Generative Language Models,1,10,14,0.082,1.066,-0.387,0.644,1.715,0.298,0.189,0.024,0.518,0.001,-0.011
+K5,2401.07510v3,Developing ChatGPT for Biology and Medicine: A Complete Review of Biomedical Question Answering,0,8,18,0.089,1.033,-0.647,-0.243,2.508,-0.084,0.326,0.024,0.518,0.014,-0.046
+K5,2410.14179v2,MultiChartQA: Benchmarking Vision-Language Models on Multi-Chart Problems,2,16,3,0.075,0.925,-0.695,0.99,2.843,0.489,0.189,0.024,1.483,-0.005,-0.021
+K5,2501.06189v1,A Multimodal Social Agent,2,44,9,0.035,0.571,-0.364,1.488,2.069,0.107,0.189,0.008,0.518,-0.084,0.006
+K5,2407.12841v2,Black-box Model Ensembling for Textual and Visual Question Answering via Information Fusion,2,15,10,0.081,0.852,-0.34,1.753,1.544,-0.084,0.189,0.024,0.518,0.014,-0.027
+K5,2302.11713v5,Can Pre-trained Vision and Language Models Answer Visual Information-Seeking Questions?,2,17,6,0.07,0.972,-0.471,2.129,1.313,0.489,0.189,0.024,0.518,0.011,-0.029
+K5,2305.17690v1,HaVQA: A Dataset for Visual Question Answering and Multimodal Research in Hausa Language,2,20,7,0.076,0.705,-0.635,2.018,2.71,0.298,0.326,0.024,-0.446,0.014,-0.016
+K5,2406.07476v3,VideoLLaMA 2: Advancing Spatial-Temporal Modeling and Audio Understanding in Video-LLMs,2,9,20,0.086,1.055,-0.263,0.836,0.691,-0.084,0.189,0.024,0.518,0.011,-0.046
+K5,2305.03204v1,VideoOFA: Two-Stage Pre-Training for Video-to-Text Generation,2,6,23,0.079,1.217,-0.143,0.896,1.213,-0.084,0.189,0.024,-0.446,0.001,-0.014
+K5,2405.14974v3,"LOVA3: Learning to Visual Question Answering, Asking and Assessment",2,4,8,0.085,1.167,-0.348,1.204,2.167,-0.084,0.189,0.024,0.518,-0.005,-0.053
+K5,2406.08068v2,Large Language Models Meet Text-Centric Multimodal Sentiment Analysis: A Survey,2,7,2,0.08,1.217,-0.573,1.655,3.196,0.489,0.189,0.024,0.518,0.006,-0.084
+N1,2303.10328v1,Revisiting Automatic Question Summarization Evaluation in the Biomedical Domain,2,20,1,0.006,1.303,-0.291,1.915,3.291,-0.001,0.072,0.002,-0.009,-0.001,0.03
+N1,2402.16986v1,Long Dialog Summarization: An Analysis,0,28,10,0.004,1.192,-0.042,2.017,0.965,-0.001,0.027,0.036,-0.009,-0.013,0.034
+N1,2402.17311v2,SKT5SciSumm -- Revisiting Extractive-Generative Approach for Multi-Document Scientific Summarization,0,6,30,0.012,1.097,-0.012,1.56,0.718,-0.001,-0.018,0.07,-0.009,0.0,-0.001
+N1,2402.06907v1,Investigating Consistency in Query-Based Meeting Summarization: A Comparative Study of Different Embedding Methods,1,31,9,0.005,0.999,-0.201,1.663,1.336,-0.001,0.072,0.07,0.293,0.004,0.03
+N1,2309.08047v3,"Bias in News Summarization: Measures, Pitfalls and Corpora",1,25,4,0.013,0.44,-0.197,2.138,2.064,-0.001,0.072,0.07,0.293,-0.003,-0.043
+N1,2310.08764v1,Calibrating Likelihoods towards Consistency in Summarization Models,1,21,6,0.012,0.595,-0.082,1.875,2.035,-0.001,0.072,0.07,-0.009,-0.005,-0.013
+N1,2311.07884v2,Fair Abstractive Summarization of Diverse Perspectives,0,5,12,0.016,0.868,-0.051,1.832,1.348,-0.001,0.072,0.07,-0.009,-0.008,-0.044
+N1,2305.14835v2,SummIt: Iterative Text Summarization via ChatGPT,0,9,2,0.009,1.46,-0.281,1.884,1.981,-0.001,0.117,0.07,0.293,-0.008,-0.001
+N1,2310.18122v2,OpinSummEval: Revisiting Automated Evaluation for Opinion Summarization,2,7,16,0.015,0.827,0.117,1.206,1.635,-0.001,-0.018,0.07,-0.009,-0.005,-0.032
+N1,2306.17384v1,SummQA at MEDIQA-Chat 2023:In-Context Learning with GPT-4 for Medical Summarization,0,8,40,0.009,1.263,0.03,1.634,0.104,-0.001,-0.018,0.07,-0.009,0.004,0.005
+N1,2406.14709v1,Factual Dialogue Summarization via Learning from Large Language Models,0,78,7,-0.004,0.76,-0.128,2.085,1.689,-0.001,0.072,-0.032,-0.009,-0.001,-0.006
+N1,2407.00747v1,A Comparative Study of Quality Evaluation Methods for Text Summarization,2,1,3,0.016,1.104,-0.132,2.419,1.652,-0.001,0.072,0.07,-0.009,0.0,-0.018
+N1,2311.04292v1,Aspect-based Meeting Transcript Summarization: A Two-Stage Approach with Weak Supervision on Sentence Classification,0,10,31,0.011,0.986,-0.122,1.573,0.794,-0.001,0.027,0.036,-0.009,0.005,-0.009
+N1,2306.03067v1,Interactive Editing for Text Summarization,0,3,25,0.016,1.069,-0.026,1.964,0.396,-0.001,0.027,0.07,-0.009,-0.013,0.024
+N1,2311.11552v1,Exploring Prompting Large Language Models as Explainable Metrics,2,2,66,0.016,1.057,0.025,0.809,0.293,-0.001,0.027,0.036,-0.009,-0.003,0.035
+N1,2408.16966v2,UserSumBench: A Benchmark Framework for Evaluating User Summarization Approaches,2,4,29,0.014,1.114,-0.019,1.823,0.447,-0.001,0.027,0.036,-0.009,-0.001,0.006
+N1,2407.11919v1,What's Wrong? Refining Meeting Summaries with LLM Feedback,1,36,8,0.01,0.506,-0.214,1.61,1.959,-0.001,0.117,0.036,0.293,-0.001,-0.022
+N1,2402.18756v1,How Much Annotation is Needed to Compare Summarization Models?,2,60,5,0.001,0.857,-0.061,2.199,1.73,-0.001,-0.018,0.002,-0.009,-0.001,0.03
+N2,2312.13179v1,Contextual Code Switching for Machine Translation using Language Models,0,9,78,0.139,0.956,0.012,1.093,0.126,-0.037,0.055,-0.093,0.174,-0.016,0.049
+N2,2410.10229v1,BanglaQuAD: A Bengali Open-domain Question Answering Dataset,2,28,5,0.049,1.438,-0.178,1.387,2.522,0.15,0.111,-0.059,0.174,-0.041,0.041
+N2,2309.15779v1,Question answering using deep learning in low resource Indian language Marathi,2,3,1,0.168,1.903,-0.463,1.754,2.647,0.15,0.167,-0.059,0.174,0.019,0.024
+N2,2411.03012v1,Leveraging Large Language Models in Code Question Answering: Baselines and Issues,0,30,8,0.081,0.74,-0.224,2.214,1.858,0.15,0.055,-0.025,0.174,0.019,0.016
+N2,2410.03923v1,Question-Answering System for Bangla: Fine-tuning BERT-Bangla for a Closed Domain,2,10,23,0.124,1.265,-0.337,0.78,1.498,0.15,0.111,-0.059,0.174,0.044,0.039
+N2,2302.11752v5,EVJVQA Challenge: Multilingual Visual Question Answering,2,13,7,0.151,0.587,-0.667,2.009,2.926,0.15,0.223,-0.059,0.174,-0.114,-0.015
+N2,2309.10945v1,"Benchmarks for Pirá 2.0, a Reading Comprehension Dataset about the Ocean, the Brazilian Coast, and Climate Change",2,8,58,0.169,0.656,-0.313,0.311,1.792,-0.037,0.111,-0.059,0.174,0.081,-0.032
+N2,2304.06623v3,Exploring the State of the Art in Legal QA Systems,0,6,20,0.16,0.791,-0.346,0.921,2.314,-0.037,0.167,-0.059,0.174,0.003,-0.036
+N2,2403.17848v1,ArabicaQA: A Comprehensive Dataset for Arabic Question Answering,2,7,10,0.15,0.883,-0.333,1.701,1.905,0.15,0.111,-0.059,0.174,-0.041,-0.011
+N2,2412.20212v1,Building a Rich Dataset to Empower the Persian Question Answering Systems,2,4,6,0.183,1.189,-0.575,1.655,2.572,0.15,0.223,-0.059,0.174,0.019,0.011
+N2,2402.17333v1,Unsupervised multiple choices question answering via universal corpus,0,27,9,0.08,0.771,-0.147,1.973,1.688,0.15,0.111,-0.025,0.174,-0.041,0.03
+N2,2308.09862v3,Breaking Language Barriers: A Question Answering Dataset for Hindi and Marathi,2,1,2,0.179,1.942,-0.586,1.689,2.44,0.15,0.167,-0.093,0.174,0.019,0.014
+N2,2404.13364v1,MahaSQuAD: Bridging Linguistic Divides in Marathi Question-Answering,2,2,4,0.191,1.786,-0.331,1.526,2.179,0.15,0.167,-0.093,0.174,-0.041,0.023
+N2,2312.07592v1,Evaluating ChatGPT as a Question Answering System: A Comprehensive Analysis and Comparison with Existing Models,0,5,3,0.149,1.461,-0.39,2.066,1.99,0.15,0.167,-0.059,0.174,0.062,-0.005
+N3,2311.16789v2,"A Survey of the Evolution of Language Model-Based Dialogue Systems: Data, Task and Models",1,9,22,0.012,1.043,0.179,1.009,-0.09,-0.001,-0.036,0.14,-0.018,0.096,-0.084
+N3,2402.18013v2,A Survey on Recent Advances in LLM-Based Multi-turn Dialogue Systems,1,6,31,0.013,1.291,0.214,0.878,-0.617,-0.001,0.022,0.084,-0.018,0.051,-0.065
+N3,2308.15053v3,Adapting Text-based Dialogue State Tracker for Spoken Dialogues,2,11,7,0.007,1.463,-0.432,1.245,1.769,-0.001,0.137,0.001,0.157,-0.025,0.026
+N3,2403.17319v1,JMultiWOZ: A Large-Scale Japanese Multi-Domain Task-Oriented Dialogue Dataset,2,4,14,0.01,1.695,0.147,1.067,0.405,-0.001,-0.036,0.084,-0.018,0.03,-0.009
+N3,2402.12234v1,Task-Oriented Dialogue with In-Context Learning,2,12,3,0.008,1.213,-0.257,1.514,2.928,-0.001,0.079,0.084,-0.018,-0.112,0.009
+N3,2311.09390v2,LEEETs-Dial: Linguistic Entrainment in End-to-End Task-oriented Dialogue systems,2,5,17,0.012,1.664,-0.249,1.372,0.115,-0.001,0.022,0.084,-0.018,0.051,0.01
+N3,2310.20479v1,Multi-User MultiWOZ: Task-Oriented Dialogues among Multiple Users,2,2,5,0.014,1.694,-0.247,2.732,0.886,0.061,0.022,0.084,-0.018,-0.025,-0.039
+N3,2305.13710v1,Using Textual Interface to Align External Knowledge for End-to-End Task-Oriented Dialogue Systems,2,1,1,0.013,2.068,-0.728,1.733,3.614,-0.001,0.194,0.084,0.683,0.096,0.019
+N3,2404.15219v2,Unsupervised End-to-End Task-Oriented Dialogue with LLMs: The Power of the Noisy Channel,2,8,4,0.007,1.728,-0.596,1.468,2.248,-0.001,0.194,0.057,0.157,0.096,-0.027
+N3,2401.00811v1,PerSHOP -- A Persian dataset for shopping dialogue systems modeling,2,13,6,0.007,1.162,-0.31,0.615,2.519,-0.001,0.079,0.112,0.333,-0.025,0.007
+N3,2305.13690v1,Towards Asking Clarification Questions for Information Seeking on Task-Oriented Dialogues,2,29,10,0.004,0.672,-0.636,0.685,2.789,-0.001,0.137,0.084,-0.018,0.03,-0.0
+N3,2401.09343v2,Efficient slot labelling,2,21,8,0.006,0.914,-0.489,1.324,2.864,-0.001,0.079,0.057,0.157,-0.634,0.05
+N3,2310.08885v1,InstructTODS: Large Language Models for End-to-End Task-Oriented Dialogue Systems,2,7,9,0.012,1.065,-0.001,1.926,1.062,-0.001,0.022,0.057,-0.018,0.051,-0.036
+N3,2412.07515v1,CoPrUS: Consistency Preserving Utterance Synthesis towards more realistic benchmark dialogues,2,3,2,0.014,1.563,-0.631,0.893,3.315,-0.001,0.137,0.084,0.683,0.005,-0.02
+N3,2310.14970v1,Towards LLM-driven Dialogue State Tracking,2,10,13,0.01,1.142,-0.067,1.45,0.996,-0.001,0.079,0.057,-0.018,-0.177,-0.025
+N4,2311.14087v1,Question Answering in Natural Language: the Special Case of Temporal Expressions,0,13,4,0.093,1.48,-0.58,1.258,2.743,0.052,0.081,-0.063,-0.029,0.023,0.047
+N4,2403.19454v1,JDocQA: Japanese Document Question Answering Dataset for Generative Language Models,0,120,6,0.021,0.412,-0.204,1.402,3.258,0.052,0.009,-0.063,-0.029,0.004,-0.019
+N4,2308.10959v2,DocPrompt: Large-scale continue pretrain for zero-shot and few-shot document question answering,0,32,9,0.028,1.121,-0.185,1.024,2.056,-0.021,0.045,-0.002,-0.029,0.064,0.085
+N4,2404.14760v2,Retrieval Augmented Generation for Domain-specific Question Answering,2,1,3,0.287,1.726,-0.279,2.05,1.785,-0.021,0.045,-0.093,0.159,-0.049,0.028
+N4,2401.08688v1,Automated Answer Validation using Text Similarity,0,42,10,0.007,0.951,-0.381,1.444,2.108,-0.021,0.045,-0.032,-0.029,-0.136,0.073
+N4,2304.06623v3,Exploring the State of the Art in Legal QA Systems,0,5,28,0.226,0.789,-0.106,0.664,1.637,-0.021,0.009,-0.063,-0.029,0.004,-0.102
+N4,2410.23511v2,Dynamic Strategy Planning for Efficient Question Answering with Large Language Models,2,24,8,0.224,0.247,-0.331,1.651,2.461,0.052,0.045,-0.063,-0.029,0.023,-0.082
+N4,2412.20212v1,Building a Rich Dataset to Empower the Persian Question Answering Systems,0,8,16,0.161,0.965,-0.655,0.972,2.184,-0.021,0.081,-0.063,-0.029,0.023,0.032
+N4,2312.11036v1,UniGen: A Unified Generative Framework for Retrieval and Question Answering with Large Language Models,2,34,2,0.016,1.152,-0.53,1.764,3.244,0.052,0.081,-0.032,-0.029,0.064,0.005
+N4,2310.13028v2,Reliable Academic Conference Question Answering: A Study Based on Large Language Model,2,27,5,0.043,1.189,-0.786,2.246,1.975,0.126,0.081,-0.032,0.159,0.039,0.054
+N4,2305.14221v3,Question Answering as Programming for Solving Time-Sensitive Questions,0,6,25,0.23,0.662,-0.11,1.509,1.002,-0.021,-0.027,-0.093,-0.029,-0.019,-0.025
+N4,2308.04028v1,Top K Relevant Passage Retrieval for Biomedical Question Answering,2,36,7,-0.017,1.379,-0.648,1.287,2.362,-0.021,0.081,-0.002,-0.029,-0.019,0.09
+N4,2304.13010v2,Unstructured and structured data: Can we have the best of both worlds with large language models?,1,2,11,0.221,1.619,-0.361,1.135,1.104,0.052,0.009,-0.032,-0.029,0.083,0.121
+N4,2411.11344v3,Mitigating Knowledge Conflicts in Language Model-Driven Question Answering,2,37,1,-0.078,1.383,-0.664,1.838,3.29,0.126,0.081,-0.032,0.159,-0.019,0.067
+N4,2402.18013v2,A Survey on Recent Advances in LLM-Based Multi-turn Dialogue Systems,0,4,212,0.272,0.726,-0.344,-0.03,-0.609,-0.021,-0.027,-0.093,-0.029,0.039,-0.13
+N4,2304.07849v3,ChatPLUG: Open-Domain Generative Dialogue System with Internet-Augmented Instruction Tuning for Digital Human,2,10,82,0.306,0.364,-0.415,0.279,1.084,-0.021,0.045,-0.093,-0.029,0.064,-0.1
+N4,2306.03959v1,Leveraging Explicit Procedural Instructions for Data-Efficient Action Prediction,0,3,52,0.227,0.97,-0.188,0.242,0.648,-0.021,0.045,-0.063,0.159,-0.019,0.074
+N4,2405.19487v2,A Full-duplex Speech Dialogue Scheme Based On Large Language Models,0,7,192,0.31,0.431,0.03,0.278,-1.165,0.052,0.009,-0.093,0.159,0.023,-0.06
+N4,2406.10960v1,ESCoT: Towards Interpretable Emotional Support Dialogue Systems,0,9,133,0.294,0.423,-0.088,-0.399,0.679,-0.021,0.009,-0.032,-0.029,-0.086,-0.07
+N5,2311.14838v1,"OpusCleaner and OpusTrainer, open source toolkits for training Machine Translation and Large language models",0,5,9,0.033,0.649,-0.391,1.229,1.52,0.141,0.002,0.031,-0.015,0.183,0.069
+N5,2401.06568v2,Lost in the Source Language: How Large Language Models Evaluate the Quality of Machine Translation,0,128,4,0.016,-0.331,-0.321,1.578,2.206,0.141,0.065,0.006,0.225,0.212,-0.045
+N5,2307.16214v1,Question Answering with Deep Neural Networks for Semi-Structured Heterogeneous Genealogical Knowledge Graphs,0,8,8,0.02,0.917,-0.15,1.523,1.017,-0.016,0.065,0.055,-0.015,0.15,-0.077
+N5,2412.02788v2,Hybrid-SQuAD: Hybrid Scholarly Question Answering Dataset,0,9,7,0.016,1.254,-0.096,0.82,1.719,-0.016,0.002,0.031,-0.015,-0.246,0.037
+N5,2401.01711v1,Evaluating Large Language Models in Semantic Parsing for Conversational Question Answering over Knowledge Graphs,0,80,10,0.013,0.386,-0.42,0.982,2.107,0.062,0.065,0.006,-0.015,0.183,0.007
+N5,2406.06573v2,MedFuzz: Exploring the Robustness of Large Language Models in Medical Question Answering,0,10,37,0.029,0.495,-0.419,1.305,0.574,0.062,0.002,0.055,-0.015,0.111,-0.038
+N5,2305.01951v3,Can LMs Generalize to Future Data? An Empirical Analysis on Text Summarization,0,2,5,0.026,1.283,-0.301,0.672,1.529,-0.016,0.065,0.006,0.225,0.111,-0.011
+N5,2311.09741v2,P^3SUM: Preserving Author's Perspective in News Summarization with Diffusion Language Models,0,1,19,0.038,1.2,-0.367,1.168,0.418,0.062,0.002,0.055,-0.015,0.15,-0.056
+N5,2403.02270v3,FENICE: Factuality Evaluation of summarization based on Natural language Inference and Claim Extraction,2,28,2,0.008,1.074,-0.166,1.837,1.391,-0.016,0.128,0.031,0.225,0.15,-0.015
+N5,2311.09184v2,Benchmarking Generation and Evaluation Capabilities of Large Language Models for Instruction Controllable Summarization,0,41,6,0.011,0.836,0.016,1.257,1.207,0.062,0.065,0.031,-0.015,0.15,-0.055
+N5,2311.07884v2,Fair Abstractive Summarization of Diverse Perspectives,0,7,133,0.028,0.624,-0.184,0.011,0.658,-0.016,0.065,0.031,-0.015,-0.389,-0.077
+N5,2408.06576v2,CTISum: A New Benchmark Dataset For Cyber Threat Intelligence Summarization,0,6,12,0.019,1.075,-0.104,0.847,1.298,-0.016,0.128,0.031,-0.015,0.011,-0.022
+N5,2304.14543v1,Discourse over Discourse: The Need for an Expanded Pragmatic Focus in Conversational AI,0,3,207,0.037,0.948,-0.082,-0.667,-0.617,-0.016,0.002,0.055,0.225,0.15,-0.012
+N5,2402.09008v1,Multi-Query Focused Disaster Summarization via Instruction-Based Prompting,0,17,1,0.009,1.641,-0.282,1.826,2.74,-0.016,0.065,0.006,-0.015,-0.055,0.068
+N5,2406.14709v1,Factual Dialogue Summarization via Learning from Large Language Models,2,101,3,0.001,0.591,-0.513,0.968,2.895,0.062,0.128,0.006,0.225,-0.055,-0.011
+N5,2307.07544v1,A Dialogue System for Assessing Activities of Daily Living: Improving Consistency with Grounded Knowledge,1,4,202,0.029,0.825,0.096,0.003,-1.063,-0.016,0.002,0.031,-0.015,0.183,-0.001
+A1,2305.02300v1,Evaluating the Efficacy of Length-Controllable Machine Translation,2,32,7,0.03,0.653,-0.527,1.347,3.202,0.232,0.281,0.037,0.465,-0.014,-0.016
+A1,2401.08429v1,"Machine Translation with Large Language Models: Prompt Engineering for Persian, English, and Russian Directions",0,2,9,0.031,1.706,-0.686,1.331,1.999,0.232,0.409,0.037,0.465,0.018,-0.024
+A1,2408.16440v2,Instruction-tuned Large Language Models for Machine Translation in the Medical Domain,0,7,18,0.031,1.334,-0.386,1.484,1.714,0.232,0.281,0.037,0.465,0.011,0.009
+A1,2301.12699v1,KG-BERTScore: Incorporating Knowledge Graph into BERTScore for Reference-Free Machine Translation Evaluation,2,1,4,0.032,1.991,-0.8,1.03,2.905,0.232,0.409,0.037,0.465,0.015,0.08
+A1,2409.02712v1,A Data Selection Approach for Enhancing Low Resource Machine Translation Using Cross-Lingual Sentence Representations,0,10,8,0.026,1.969,-0.218,1.574,1.261,0.232,0.154,0.037,0.465,0.021,0.077
+A1,2306.15399v1,Quality Estimation of Machine Translated Texts based on Direct Evidence from Training Data,2,12,2,0.028,1.68,-0.814,1.616,3.396,0.089,0.409,0.037,0.465,0.015,0.096
+A1,2409.13747v1,Machine Translation with Large Language Models: Decoder Only vs. Encoder-Decoder,0,6,14,0.028,1.946,-0.53,1.731,1.062,0.232,0.281,0.037,0.465,0.007,0.102
+A1,2412.18669v1,Advancing Explainability in Neural Machine Translation: Analytical Metrics for Attention and Alignment Consistency,1,35,6,0.02,1.414,-0.445,1.344,2.074,0.376,0.281,0.008,0.465,0.015,0.167
+A1,2305.14016v2,Target-Agnostic Gender-Aware Contrastive Learning for Mitigating Bias in Multilingual Machine Translation,0,3,34,0.03,1.489,-0.21,1.243,1.086,0.232,0.154,0.037,0.465,0.015,-0.038
+A1,2410.14057v1,Towards Cross-Cultural Machine Translation with Retrieval-Augmented Generation from Multilingual Knowledge Graphs,0,9,33,0.029,1.498,-0.583,1.157,1.482,0.232,0.281,0.037,0.465,0.015,-0.052
+A1,2306.13041v2,Towards Explainable Evaluation Metrics for Machine Translation,2,8,1,0.032,1.266,-0.777,2.375,3.225,0.376,0.409,0.037,1.09,-0.024,-0.138
+A1,2307.03131v2,BLEURT Has Universal Translations: An Analysis of Automatic Metrics by Minimum Risk Training,2,16,3,0.027,1.656,-0.523,1.741,2.969,0.089,0.281,0.037,0.465,0.015,-0.003
+A1,2408.03119v1,Evaluating the Translation Performance of Large Language Models Based on Euas-20,1,5,10,0.028,1.986,-0.413,1.602,1.37,0.089,0.281,0.037,0.465,0.011,0.048
+A1,2311.05350v1,There's no Data Like Better Data: Using QE Metrics for MT Data Filtering,2,4,5,0.03,1.43,-0.717,1.911,2.541,0.232,0.409,0.037,0.465,0.018,-0.048
+A2,2407.03809v1,Finetuning End-to-End Models for Estonian Conversational Spoken Language Translation,2,4,4,0.026,1.799,-0.789,1.768,2.444,-0.006,0.383,0.052,1.25,0.005,0.014
+A2,2412.16500v3,Speech Retrieval-Augmented Generation without Automatic Speech Recognition,2,2,1,0.026,2.311,-0.965,2.801,3.468,0.413,0.383,0.052,1.25,-0.01,0.03
+A2,2312.09781v4,GSQA: An End-to-End Model for Generative Spoken Question Answering,2,3,11,0.026,1.933,0.041,1.767,-0.126,-0.006,-0.03,0.052,-0.025,0.005,0.03
+A2,2406.15888v2,Real-time Speech Summarization for Medical Conversations,2,9,7,0.024,1.264,-0.39,1.532,1.475,0.134,0.177,0.052,0.612,-0.017,0.01
+A2,2408.14418v3,MEDSAGE: Enhancing Robustness of Medical Dialogue Summarization to ASR Errors with LLM-generated Synthetic Dialogues,2,1,2,0.027,2.128,-1.006,2.499,4.061,0.134,0.383,0.052,1.25,0.015,0.002
+A2,2308.15053v3,Adapting Text-based Dialogue State Tracker for Spoken Dialogues,2,6,5,0.026,1.689,-0.509,1.62,2.136,-0.006,0.28,0.052,1.25,-0.004,0.023
+A2,2410.13385v1,On the Use of Audio to Improve Dialogue Policies,2,10,9,0.02,1.572,-0.183,2.059,0.683,-0.006,0.073,0.052,-0.025,-0.004,0.025
+A2,2411.13577v2,WavChat: A Survey of Spoken Dialogue Models,2,12,8,0.024,1.103,-0.63,1.828,1.696,-0.006,0.28,0.052,0.612,-0.017,-0.09
+A2,2303.07316v1,FaceChat: An Emotion-Aware Face-to-face Dialogue Framework,1,8,15,0.023,1.416,-0.097,0.949,0.161,-0.006,0.073,0.052,-0.025,-0.004,0.025
+A2,2306.00482v1,Inspecting Spoken Language Understanding from Kids for Basic Math Learning at Home,2,5,6,0.027,1.365,-0.822,1.251,2.985,-0.006,0.383,0.052,1.25,0.008,-0.024
+A2,2405.19487v2,A Full-duplex Speech Dialogue Scheme Based On Large Language Models,2,15,10,0.023,1.13,-0.251,1.685,0.813,0.134,0.177,0.052,-0.025,0.005,-0.026
+A2,2310.16609v1,Back Transcription as a Method for Evaluating Robustness of Natural Language Understanding Models to Speech Recognition Errors,2,7,3,0.026,1.629,-0.674,2.831,3.469,0.273,0.28,0.052,1.25,0.018,0.001
+A3,2301.03447v1,Automatic Standardization of Arabic Dialects for Machine Translation,0,1,3,0.082,2.236,0.003,2.244,0.376,0.0,-0.001,0.147,0.0,-0.003,0.001
+A3,2310.15612v3,"Machine Translation for Nko: Tools, Corpora and Baseline Results",0,22,10,0.038,0.575,0.003,1.116,0.334,0.0,-0.001,0.147,0.0,-0.001,-0.001
+A3,2306.07152v1,Measuring Sentiment Bias in Machine Translation,2,3,15,0.075,1.057,0.003,0.856,-0.204,0.0,-0.001,0.147,0.0,-0.009,0.0
+A3,2411.19855v4,Artificial intelligence contribution to translation industry: looking back and forward,0,6,20,0.061,0.893,0.003,0.889,-0.204,0.0,-0.001,0.147,0.0,0.0,-0.001
+A3,2404.17010v1,Türkçe Dil Modellerinin Performans Karşılaştırması Performance Comparison of Turkish Language Models,0,4,8,0.075,1.1,0.003,1.34,-0.204,0.0,-0.001,0.147,0.0,0.005,0.001
+A3,2501.06189v1,A Multimodal Social Agent,0,261,7,-0.006,-0.108,0.003,-0.163,2.811,0.0,-0.001,-0.021,0.0,-0.021,0.0
+A3,2305.17690v1,HaVQA: A Dataset for Visual Question Answering and Multimodal Research in Hausa Language,0,10,2,0.063,0.69,0.003,0.663,3.611,0.0,-0.001,0.147,0.0,0.003,-0.0
+A3,2305.07565v1,A Memory Model for Question Answering from Streaming Data Supported by Rehearsal and Anticipation of Coreference Information,0,9,13,0.061,0.809,0.003,1.22,-0.204,0.0,-0.001,0.147,0.0,0.006,-0.0
+A3,2305.18565v1,PaLI-X: On Scaling up a Multilingual Vision and Language Model,0,7,35,0.067,0.732,0.003,0.408,-0.204,0.0,-0.001,0.147,0.0,0.002,-0.002
+A3,2308.16687v2,DictaBERT: A State-of-the-Art BERT Suite for Modern Hebrew,0,15,9,0.046,0.723,0.003,1.167,0.331,0.0,-0.001,0.147,0.0,0.002,0.002
+A3,2301.02284v1,Unsupervised Broadcast News Summarization; a comparative study on Maximal Marginal Relevance (MMR) and Latent Semantic Analysis (LSA),0,355,6,-0.006,-0.221,0.003,-0.155,3.197,0.0,-0.001,-0.021,0.0,0.006,0.0
+A3,2406.11289v1,A Systematic Survey of Text Summarization: From Statistical Methods to Large Language Models,0,48,4,0.014,0.121,0.003,0.06,3.512,0.0,-0.001,0.147,0.0,0.003,-0.003
+A3,2305.11503v1,A Topic-aware Summarization Framework with Different Modal Side Information,0,8,39,0.055,0.959,0.003,-0.442,0.379,0.0,-0.001,0.147,0.0,0.0,-0.0
+A3,2404.04272v1,Selecting Query-bag as Pseudo Relevance Feedback for Information-seeking Conversations,0,5,12,0.064,1.159,0.003,0.933,-0.204,0.0,-0.001,0.147,0.0,0.002,0.0
+A3,2309.01339v1,UniSA: Unified Generative Framework for Sentiment Analysis,2,80,5,-0.006,0.349,0.003,0.738,2.137,0.0,-0.001,-0.021,0.0,-0.006,-0.001
+A3,2306.14096v5,Chinese Fine-Grained Financial Sentiment Analysis with Large Language Models,2,2,25,0.076,1.205,-1.38,0.88,0.368,0.0,0.291,0.147,0.0,0.0,0.001
+A3,2311.01757v1,Indo LEGO-ABSA: A Multitask Generative Aspect Based Sentiment Analysis for Indonesian Language,2,83,1,-0.006,0.336,0.003,0.732,4.742,0.0,-0.001,-0.021,0.0,0.003,0.001
+A4,2305.16433v1,Neural Machine Translation for Mathematical Formulae,0,12,6,0.088,0.737,-0.637,0.474,2.214,0.0,0.321,0.52,-0.0,-0.009,-0.023
+A4,2308.10959v2,DocPrompt: Large-scale continue pretrain for zero-shot and few-shot document question answering,0,7,4,0.085,1.518,0.006,1.945,-0.074,0.0,-0.002,0.52,-0.0,0.004,0.088
+A4,2307.16214v1,Question Answering with Deep Neural Networks for Semi-Structured Heterogeneous Genealogical Knowledge Graphs,0,8,14,0.088,0.956,0.006,1.143,-0.021,0.0,-0.002,0.52,-0.0,0.003,-0.103
+A4,2302.05061v1,ControversialQA: Exploring Controversy in Question Answering,0,10,8,0.078,1.08,0.006,1.552,-0.106,0.0,-0.002,0.52,-0.0,-0.009,0.108
+A4,2311.02956v1,In-Context Learning for Knowledge Base Question Answering for Unmanned Systems based on Large Language Models,0,4,7,0.097,1.544,0.006,1.347,-0.073,0.0,-0.002,0.52,-0.0,0.005,0.056
+A4,2410.20021v2,Think Carefully and Check Again! Meta-Generation Unlocking LLMs for Low-Resource Cross-Lingual Summarization,2,6,2,0.09,1.155,-1.027,0.644,4.395,0.0,0.321,0.52,-0.0,0.005,-0.074
+A4,2308.11351v2,MMAPS: End-to-End Multi-Grained Multi-Modal Attribute-Aware Product Summarization,0,2,3,0.104,1.651,0.006,2.52,-0.075,0.0,-0.002,0.52,-0.0,0.002,-0.007
+A4,2305.09220v1,Towards Unifying Multi-Lingual and Cross-Lingual Summarization,2,1,1,0.108,1.981,-1.124,0.86,3.773,0.0,0.321,0.52,-0.0,-0.003,-0.079
+A4,2305.13690v1,Towards Asking Clarification Questions for Information Seeking on Task-Oriented Dialogues,0,3,5,0.102,1.625,0.006,1.419,0.163,0.0,-0.002,0.52,-0.0,0.001,-0.0
+A4,2303.04134v2,A Hybrid Architecture for Out of Domain Intent Detection and Intent Discovery,0,9,9,0.084,1.115,0.006,1.179,0.069,0.0,-0.002,0.52,-0.0,0.002,0.017
+A4,2403.08217v1,Research on the Application of Deep Learning-based BERT Model in Sentiment Analysis,0,5,10,0.095,1.536,0.006,0.642,-0.033,0.0,-0.002,0.52,-0.0,0.003,0.056
+A5,2305.02300v1,Evaluating the Efficacy of Length-Controllable Machine Translation,0,4,45,-0.026,1.222,-0.017,1.094,-0.468,-0.005,-0.058,0.082,-0.04,-0.009,-0.012
+A5,2409.14842v3,HW-TSC's Submission to the CCMT 2024 Machine Translation Tasks,1,10,26,-0.021,1.119,0.088,0.981,0.193,-0.005,0.046,0.082,-0.04,0.004,0.036
+A5,2403.19142v1,A Tulu Resource for Machine Translation,0,7,10,-0.024,0.781,-0.504,1.548,1.013,-0.005,0.151,0.082,0.824,-0.025,-0.003
+A5,2406.01441v2,LexMatcher: Dictionary-centric Data Collection for LLM-based Machine Translation,1,8,11,-0.022,0.904,-0.08,1.951,0.829,0.046,0.046,0.082,-0.04,0.001,-0.009
+A5,2306.07414v1,Textual Augmentation Techniques Applied to Low Resource Machine Translation: Case of Swahili,2,20,1,-0.012,0.902,-0.5,2.147,3.376,0.046,0.151,0.0,-0.04,0.007,0.037
+A5,2409.02712v1,A Data Selection Approach for Enhancing Low Resource Machine Translation Using Cross-Lingual Sentence Representations,0,11,6,-0.023,0.755,-0.465,1.901,2.121,0.097,0.151,0.082,-0.04,0.013,0.058
+A5,2304.07869v2,Neural Machine Translation For Low Resource Languages,0,25,2,-0.012,0.798,-0.456,2.366,2.222,0.046,0.046,0.0,0.824,-0.016,0.041
+A5,2307.12835v1,Joint Dropout: Improving Generalizability in Low-Resource Neural Machine Translation through Phrase Pair Variables,2,2,5,-0.031,1.308,-0.474,2.121,0.917,0.046,0.151,0.082,0.824,0.012,0.013
+A5,2408.03119v1,Evaluating the Translation Performance of Large Language Models Based on Euas-20,0,5,8,-0.021,1.437,0.016,2.044,0.526,-0.005,0.046,0.082,-0.04,0.007,0.036
+A5,2404.02392v1,Low-resource neural machine translation with morphological modeling,0,34,9,-0.011,0.619,-0.445,1.959,1.716,0.046,0.151,0.0,-0.04,-0.009,-0.003
+A5,2303.01793v1,Exploiting Language Relatedness in Machine Translation Through Domain Adaptation Techniques,0,3,4,-0.03,1.058,-0.419,1.557,1.774,-0.005,0.151,0.082,0.824,0.001,-0.006
+A5,2310.14644v1,Multilingual k-Nearest-Neighbor Machine Translation,0,6,33,-0.027,0.767,-0.419,0.356,0.706,-0.005,0.046,0.082,0.824,-0.025,0.015
+A5,2408.14418v3,MEDSAGE: Enhancing Robustness of Medical Dialogue Summarization to ASR Errors with LLM-generated Synthetic Dialogues,2,9,28,-0.021,0.977,-0.312,0.75,0.808,-0.005,0.151,0.082,-0.04,0.013,0.003
+A5,2408.10516v1,Data Augmentation Integrating Dialogue Flow and Style to Adapt Spoken Dialogue Systems to Low-Resource User Groups,2,1,3,-0.034,1.943,-0.179,2.138,1.053,0.097,0.046,0.082,-0.04,0.016,-0.004
+A5,2310.00734v1,Robust Sentiment Analysis for Low Resource languages Using Data Augmentation Approaches: A Case Study in Marathi,2,50,7,-0.011,0.385,-0.571,1.423,2.137,0.097,0.151,0.0,0.824,0.015,0.04
+T1,2303.07992v3,Can ChatGPT Replace Traditional KBQA Models? An In-depth Analysis of the Question Answering Performance of the GPT LLM Family,0,3,13,0.075,2.075,-0.167,1.145,0.962,-0.009,0.022,0.071,-0.018,0.034,-0.009
+T1,2410.14179v2,MultiChartQA: Benchmarking Vision-Language Models on Multi-Chart Problems,1,6,8,0.07,1.647,-0.375,0.727,1.8,0.059,0.037,0.071,0.979,-0.006,-0.027
+T1,2305.14211v1,Towards Graph-hop Retrieval and Reasoning in Complex Question Answering over Textual Database,2,2,1,0.082,2.001,-0.953,2.601,3.925,0.196,0.067,0.071,-0.018,0.016,-0.045
+T1,2305.13691v2,Few-Shot Data Synthesis for Open Domain Multi-Hop Question Answering,2,9,6,0.073,1.274,-0.681,2.344,1.803,0.128,0.067,0.071,0.481,0.007,-0.059
+T1,2408.04259v2,EfficientRAG: Efficient Retriever for Multi-Hop Question Answering,2,7,9,0.07,1.473,-0.515,1.864,1.176,0.128,0.052,0.071,0.481,-0.015,-0.021
+T1,2412.05821v2,An Entailment Tree Generation Approach for Multimodal Multi-Hop Question Answering with Mixture-of-Experts and Iterative Feedback Mechanism,2,4,5,0.078,1.765,-0.651,1.695,1.887,0.128,0.067,0.071,0.481,0.032,-0.007
+T1,2409.19753v4,CoTKR: Chain-of-Thought Enhanced Knowledge Rewriting for Complex Knowledge Graph Question Answering,2,5,10,0.068,1.773,-0.24,1.777,1.107,0.059,0.037,0.071,-0.018,0.016,-0.054
+T1,2305.05936v1,Multi-hop Commonsense Knowledge Injection Framework for Zero-Shot Commonsense Question Answering,2,17,3,0.044,1.795,-0.619,2.066,2.012,0.128,0.052,0.042,0.979,0.012,0.013
+T1,2402.11542v2,Question Answering Over Spatio-Temporal Knowledge Graph,2,10,7,0.067,1.486,-0.471,1.32,2.046,-0.009,0.037,0.071,0.979,-0.027,-0.037
+T1,2305.18742v1,Graph Reasoning for Question Answering with Triplet Retrieval,1,8,4,0.059,1.688,-0.432,1.895,1.926,0.059,0.037,0.071,0.481,-0.015,0.044
+T1,2311.09821v2,Towards Robust Temporal Reasoning of Large Language Models via a Multi-Hop QA Dataset and Pseudo-Instruction Tuning,2,1,2,0.083,1.873,-0.653,2.158,2.456,0.196,0.052,0.071,0.481,0.03,-0.032
+T2,2402.19052v1,Exploring the Efficacy of Large Language Models in Summarizing Mental Health Counseling Sessions: A Benchmark Study,2,13,9,0.067,1.08,-0.602,2.552,2.386,0.221,0.165,0.041,0.406,0.024,-0.013
+T2,2312.04262v2,PsyChat: A Client-Centric Dialogue System for Mental Health Support,2,7,4,0.107,1.705,-0.947,2.377,3.896,0.334,0.254,0.062,0.406,0.001,0.027
+T2,2404.11447v1,Research on emotionally intelligent dialogue generation based on automatic dialogue system,2,9,11,0.07,1.709,-0.34,1.015,2.317,-0.005,0.076,0.041,-0.013,0.007,0.059
+T2,2301.09412v1,Deep Learning Mental Health Dialogue System,2,10,6,0.07,1.65,-0.673,2.802,2.807,0.221,0.165,0.041,0.406,-0.04,0.049
+T2,2402.12738v1,Can Large Language Models be Used to Provide Psychological Counselling? An Analysis of GPT-4-Generated Responses Using Role-play Dialogues,2,4,10,0.11,2.052,-0.664,1.633,2.212,-0.005,0.254,0.062,0.406,0.034,0.046
+T2,2404.08888v1,Towards Enhancing Health Coaching Dialogue in Low-Resource Settings,1,6,8,0.111,1.566,-0.607,1.551,3.166,0.108,0.165,0.062,0.406,-0.006,-0.007
+T2,2411.00604v1,ConvCounsel: A Conversational Dataset for Student Counseling,2,2,5,0.118,2.375,-0.662,2.037,3.138,-0.005,0.165,0.062,0.406,-0.025,0.043
+T2,2310.08017v1,Harnessing Large Language Models' Empathetic Response Generation Capabilities for Online Mental Health Counselling Support,2,3,3,0.118,1.891,-0.762,2.817,3.317,0.334,0.165,0.062,0.406,0.019,0.018
+T2,2305.08200v1,A Cognitive Stimulation Dialogue System with Multi-source Knowledge Fusion for Elders with Cognitive Impairment,2,8,7,0.106,1.378,-0.685,1.067,3.924,-0.005,0.254,0.062,0.826,0.022,0.004
+T2,2406.10960v1,ESCoT: Towards Interpretable Emotional Support Dialogue Systems,2,5,1,0.111,1.859,-0.586,2.39,3.952,0.221,0.165,0.062,0.826,-0.025,-0.034
+T2,2305.00450v3,SMILE: Single-turn to Multi-turn Inclusive Language Expansion via ChatGPT for Mental Health Support,2,1,2,0.119,2.066,-0.855,2.423,3.776,0.334,0.254,0.062,0.406,0.022,-0.024
+T3,2401.10016v1,Gender Bias in Machine Translation and The Era of Large Language Models,1,10,21,0.014,0.788,-0.26,1.341,1.366,0.271,0.062,0.047,-0.041,0.015,-0.035
+T3,2408.16440v2,Instruction-tuned Large Language Models for Machine Translation in the Medical Domain,2,59,10,0.007,0.393,-0.442,1.568,2.074,0.271,0.062,0.01,0.433,0.015,0.007
+T3,2403.19142v1,A Tulu Resource for Machine Translation,0,5,16,0.009,1.348,-0.126,1.421,1.267,0.052,0.019,0.047,-0.041,-0.053,-0.003
+T3,2409.02712v1,A Data Selection Approach for Enhancing Low Resource Machine Translation Using Cross-Lingual Sentence Representations,1,2,2,0.016,2.132,-0.118,1.736,1.437,0.052,0.019,0.047,-0.041,0.029,0.062
+T3,2405.02933v2,Relay Decoding: Concatenating Large Language Models for Machine Translation,2,12,4,0.008,1.204,-0.421,1.629,1.894,0.271,0.062,0.01,0.433,-0.008,0.072
+T3,2409.13747v1,Machine Translation with Large Language Models: Decoder Only vs. Encoder-Decoder,2,13,3,0.007,1.81,-0.334,1.738,1.587,0.271,0.062,0.01,-0.041,0.009,0.081
+T3,2303.16104v1,Hallucinations in Large Multilingual Translation Models,1,62,8,0.007,0.472,-0.386,1.732,2.137,0.271,0.062,0.01,0.433,-0.053,-0.072
+T3,2305.13085v2,Decomposed Prompting for Machine Translation Between Related Languages using Large Language Models,2,117,6,0.004,0.409,-0.219,2.195,2.459,0.271,-0.023,0.01,-0.041,0.015,-0.029
+T3,2304.07869v2,Neural Machine Translation For Low Resource Languages,0,24,9,0.007,1.025,-0.184,2.007,1.583,0.052,0.062,0.01,-0.041,-0.034,0.044
+T3,2401.03314v1,Enhancing Context Through Contrast,0,3,82,0.016,1.061,0.025,-0.098,1.016,-0.057,0.019,0.047,-0.041,-0.122,0.055
+T3,2301.08008v1,Improving Machine Translation with Phrase Pair Injection and Corpus Filtering,0,1,11,0.02,2.09,-0.101,1.432,0.732,0.052,0.019,0.01,-0.041,0.002,0.078
+T3,2408.03119v1,Evaluating the Translation Performance of Large Language Models Based on Euas-20,2,6,1,0.008,1.516,-0.429,1.699,2.938,0.271,0.062,0.01,-0.041,0.015,0.039
+T3,2309.13222v1,Hindi to English: Transformer-Based Neural Machine Translation,0,56,5,-0.006,1.267,0.032,2.041,1.776,0.052,-0.023,-0.027,-0.041,-0.019,0.068
+T3,2407.08819v1,"Rule-Based, Neural and LLM Back-Translation: Comparative Insights from a Variant of Ladin",1,4,38,0.015,0.898,-0.227,0.653,1.63,0.052,0.062,0.047,-0.041,0.025,0.006
+T3,2407.05189v1,Enhancing Language Learning through Technology: Introducing a New English-Azerbaijani (Arabic Script) Parallel Corpus,0,7,20,0.011,1.026,0.025,0.878,1.677,-0.057,-0.023,0.047,-0.041,0.025,0.048
+T3,2312.13179v1,Contextual Code Switching for Machine Translation using Language Models,2,9,7,0.007,1.404,-0.41,1.724,1.888,0.162,0.062,0.01,-0.041,-0.008,0.106
+T3,2411.00604v1,ConvCounsel: A Conversational Dataset for Student Counseling,0,8,143,0.014,0.764,0.083,0.215,-0.586,-0.057,-0.023,0.047,-0.041,-0.034,0.068
+T4,2408.13545v2,IQA-EVAL: Automatic Evaluation of Human-Model Interactive Question Answering,1,10,11,0.05,1.48,-0.138,1.329,0.98,0.062,0.062,0.025,0.376,0.001,-0.045
+T4,2312.13871v2,"Evaluating Task-oriented Dialogue Systems: A Systematic Review of Measures, Constructs and their Operationalisations",2,5,17,0.074,1.316,-0.202,1.772,0.446,-0.005,0.062,0.025,0.376,0.021,-0.192
+T4,2309.07998v1,Exploring the Impact of Human Evaluator Group on Chat-Oriented Dialogue Evaluation,2,1,2,0.063,1.818,-0.723,2.274,2.265,0.062,0.229,0.025,0.376,0.013,0.07
+T4,2306.12794v3,Overview of Robust and Multilingual Automatic Evaluation Metrics for Open-Domain Dialogue Systems at DSTC 11 Track 4,2,3,9,0.067,1.469,-0.199,2.316,0.459,0.062,0.062,0.025,0.376,0.031,-0.027
+T4,2307.07544v1,A Dialogue System for Assessing Activities of Daily Living: Improving Consistency with Grounded Knowledge,0,9,18,0.065,1.275,0.097,1.64,0.679,-0.005,-0.104,0.025,-0.02,0.021,-0.001
+T4,2303.07316v1,FaceChat: An Emotion-Aware Face-to-face Dialogue Framework,0,7,30,0.054,1.666,0.145,1.451,-0.179,-0.005,-0.104,0.025,-0.02,-0.006,0.054
+T4,2401.02256v1,Rethinking Response Evaluation from Interlocutor's Eye for Open-Domain Dialogue Systems,2,92,8,-0.031,0.704,-0.709,2.279,2.367,0.128,0.229,-0.009,-0.02,0.013,0.03
+T4,2306.03361v3,"WHAT, WHEN, and HOW to Ground: Designing User Persona-Aware Conversational Agents for Engaging Dialogue",0,60,10,0.015,0.635,-0.465,2.482,1.665,-0.005,0.062,0.008,-0.02,0.024,0.019
+T4,2302.11280v1,Topic-switch adapted Japanese Dialogue System based on PLATO-2,0,8,34,0.06,1.408,-0.151,1.076,0.373,-0.005,0.229,0.025,-0.02,0.001,-0.0
+T4,2309.11000v1,Towards Joint Modeling of Dialogue Response and Speech Synthesis based on Large Language Model,0,50,4,0.037,0.154,-0.951,2.489,3.823,0.062,0.229,0.025,-0.02,0.021,0.04
+T4,2404.01015v2,PairEval: Open-domain Dialogue Evaluation with Pairwise Comparison,2,22,7,0.041,0.955,-0.343,1.621,2.551,0.062,0.229,0.025,-0.02,-0.016,-0.024
+T4,2412.09034v2,Dialogue Language Model with Large-Scale Persona Data Engineering,0,6,1,0.053,1.783,-0.349,2.591,2.097,-0.005,0.229,0.025,0.376,-0.006,0.028
+T4,2406.11228v1,ComperDial: Commonsense Persona-grounded Dialogue Dataset and Benchmark,2,4,3,0.057,1.721,-0.831,1.984,2.315,-0.005,0.395,0.025,0.376,-0.016,-0.072
+T4,2310.10735v1,Building Persona Consistent Dialogue Agents with Offline Reinforcement Learning,0,2,5,0.069,1.439,-0.699,2.313,1.864,-0.005,0.229,0.025,-0.02,-0.006,-0.028
+T4,2310.08017v1,Harnessing Large Language Models' Empathetic Response Generation Capabilities for Online Mental Health Counselling Support,0,12,6,0.049,1.165,-0.327,1.751,2.256,0.062,0.062,0.025,-0.02,0.021,0.036
+T5,2303.10328v1,Revisiting Automatic Question Summarization Evaluation in the Biomedical Domain,0,11,9,0.035,1.316,-0.223,1.351,2.427,0.105,0.202,0.058,-0.042,-0.008,0.061
+T5,2403.05303v1,ACLSum: A New Dataset for Aspect-based Summarization of Scientific Publications,2,9,4,0.038,1.334,-0.781,2.109,2.509,0.431,0.364,0.058,1.321,0.01,-0.041
+T5,2402.16986v1,Long Dialog Summarization: An Analysis,0,15,8,0.022,1.589,-0.615,1.911,2.24,0.105,0.364,0.058,-0.042,-0.089,0.069
+T5,2312.04440v1,OpenAsp: A Benchmark for Multi-document Open Aspect-based Summarization,2,6,3,0.042,1.382,-0.978,2.495,2.798,0.431,0.364,0.058,1.321,0.002,-0.06
+T5,2402.06907v1,Investigating Consistency in Query-Based Meeting Summarization: A Comparative Study of Different Embedding Methods,1,16,10,0.024,1.316,-0.22,1.648,1.877,0.268,0.202,0.058,-0.042,0.027,0.06
+T5,2408.02584v1,Leveraging the Power of LLMs: A Fine-Tuning Approach for High-Quality Aspect-Based Summarization,2,1,1,0.044,2.094,-1.082,2.15,3.292,0.431,0.364,0.058,1.321,0.032,0.002
+T5,2404.00594v1,LexAbSumm: Aspect-based Summarization of Legal Decisions,2,5,7,0.042,1.479,-0.981,1.534,1.998,0.431,0.364,0.058,1.321,-0.037,0.029
+T5,2310.18122v2,OpinSummEval: Revisiting Automated Evaluation for Opinion Summarization,0,10,13,0.039,1.285,-0.207,1.628,2.17,0.105,0.202,0.058,-0.042,-0.037,-0.063
+T5,2311.09212v3,"Controllable Text Summarization: Unraveling Challenges, Approaches, and Prospects -- A Survey",2,7,12,0.04,1.475,-0.208,1.485,2.104,0.105,0.202,0.058,-0.042,0.002,-0.083
+T5,2402.10554v2,Disordered-DABS: A Benchmark for Dynamic Aspect-Based Summarization in Disordered Texts,2,3,6,0.042,2.004,-0.884,1.309,2.281,0.431,0.364,0.058,1.321,0.017,-0.0
+T5,2402.19052v1,Exploring the Efficacy of Large Language Models in Summarizing Mental Health Counseling Sessions: A Benchmark Study,0,8,20,0.04,1.313,-0.618,0.118,1.812,-0.058,0.364,0.058,1.321,0.036,-0.025
+T5,2311.04292v1,Aspect-based Meeting Transcript Summarization: A Two-Stage Approach with Weak Supervision on Sentence Classification,2,4,5,0.043,1.572,-1.068,1.915,3.043,0.431,0.364,0.058,0.639,0.032,-0.018
+T5,2406.03479v2,MODABS: Multi-Objective Learning for Dynamic Aspect-Based Summarization,2,2,2,0.043,1.787,-1.079,2.198,2.841,0.431,0.364,0.058,1.321,-0.008,-0.007

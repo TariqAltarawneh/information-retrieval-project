@@ -1,0 +1,6 @@
+name: arxiv-search-phase2
+services:
+  app:
+    build: .
+    ports:
+      - "7860:7860"

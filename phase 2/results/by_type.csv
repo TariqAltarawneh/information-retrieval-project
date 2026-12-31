@@ -1,0 +1,9 @@
+type,system,P@10,Recall@10,Recall@50,MAP,nDCG@10
+keyword,Phase 1 fusion (RRF),0.86,0.2884,0.7921,0.7284,0.8533
+natural language,Phase 1 fusion (RRF),0.5,0.1775,0.5434,0.4051,0.5125
+ambiguous,Phase 1 fusion (RRF),0.46,0.1825,0.4471,0.3288,0.4823
+noisy,Phase 1 fusion (RRF),0.74,0.3255,0.6936,0.5311,0.6762
+keyword,Pairwise linear (final),0.98,0.3297,0.831,0.8155,0.9586
+natural language,Pairwise linear (final),0.64,0.2284,0.6339,0.4656,0.6437
+ambiguous,Pairwise linear (final),0.52,0.2147,0.5073,0.4268,0.5913
+noisy,Pairwise linear (final),0.82,0.355,0.7395,0.6443,0.7668

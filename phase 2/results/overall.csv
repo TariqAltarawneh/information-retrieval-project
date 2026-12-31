@@ -1,0 +1,9 @@
+system,P@10,Recall@10,Recall@50,MAP,nDCG@10
+BM25 only,0.605,0.2295,0.5624,0.4558,0.6025
+Dense only,0.67,0.2526,0.6273,0.4933,0.6369
+Phase 1 weighted,0.64,0.243,0.6171,0.4903,0.6167
+Phase 1 fusion (RRF),0.64,0.2435,0.6191,0.4983,0.6311
+Feature average (no learning),0.735,0.2792,0.6555,0.576,0.7421
+Logistic (pointwise),0.68,0.2592,0.6668,0.5561,0.6912
+Boosted trees (pointwise),0.715,0.2712,0.6717,0.5591,0.7102
+Pairwise linear (final),0.74,0.282,0.6779,0.5881,0.7401

@@ -1,0 +1,11 @@
+track,id,text,MAP_before,MAP_after
+Arabic,K1,machine translation languages low resource,0.7615,0.7792
+Arabic,K2,text medical clinical,0.8623,0.889
+Arabic,K3,question answering knowledge graph,0.7976,0.7806
+Arabic,K4,summarization dialogue meeting,0.7802,0.7744
+Arabic,T2,chatbot mental health emotional support,0.8335,0.822
+Session,A1,translation quality estimation,0.5758,0.5753
+Session,A2,spoken dialogue speech,0.8542,0.8695
+Session,A3,opinion mining of customer reviews,0.1811,0.4611
+Session,A4,multilingual news summaries,0.1686,0.3496
+Session,A5,synthetic training data generation,0.3543,0.4441

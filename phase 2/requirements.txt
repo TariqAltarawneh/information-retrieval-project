@@ -1,0 +1,8 @@
+numpy==1.26.4
+pandas==2.2.1
+scikit-learn==1.8.0
+rank_bm25==0.2.2
+pyspellchecker==0.9.1
+gradio==6.31.0
+matplotlib==3.10.8
+reportlab==4.4.5

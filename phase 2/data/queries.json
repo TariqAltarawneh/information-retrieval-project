@@ -1,0 +1,2862 @@
+[
+ {
+  "id": "K1",
+  "type": "keyword",
+  "query": "low resource machine translation",
+  "intent": "Papers about translating languages with little parallel data (new corpora, transfer, augmentation).",
+  "why_hard": "'machine translation' matches about 110 papers, so only 'low resource' separates the target set. Many relevant papers never say 'low resource' in the title; they name a language instead (Tulu, Nko, Igbo, Aromanian).",
+  "relevant": [
+   {
+    "arxiv_id": "2403.19142v1",
+    "title": "A Tulu Resource for Machine Translation",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2306.07414v1",
+    "title": "Textual Augmentation Techniques Applied to Low Resource Machine Translation: Case of Swahili",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2301.03447v1",
+    "title": "Automatic Standardization of Arabic Dialects for Machine Translation",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2409.02712v1",
+    "title": "A Data Selection Approach for Enhancing Low Resource Machine Translation Using Cross-Lingual Sentence Representations",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2407.04796v2",
+    "title": "Toucan: Many-to-Many Translation for 150 African Language Pairs",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2404.13813v1",
+    "title": "From LLM to NMT: Advancing Low-Resource Machine Translation with Claude",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2410.15263v1",
+    "title": "Back to School: Translation Using Grammar Books",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2301.03971v1",
+    "title": "Unsupervised Mandarin-Cantonese Machine Translation",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2305.13085v2",
+    "title": "Decomposed Prompting for Machine Translation Between Related Languages using Large Language Models",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2405.11819v1",
+    "title": "Beyond MLE: Investigating SEARNN for Low-Resourced Neural Machine Translation",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2304.07869v2",
+    "title": "Neural Machine Translation For Low Resource Languages",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2310.15612v3",
+    "title": "Machine Translation for Nko: Tools, Corpora and Baseline Results",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2405.00997v1",
+    "title": "The IgboAPI Dataset: Empowering Igbo Language Technologies through Multi-dialectal Enrichment",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2301.08008v1",
+    "title": "Improving Machine Translation with Phrase Pair Injection and Corpus Filtering",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2405.08997v2",
+    "title": "LLM-Assisted Rule Based Machine Translation for Low/No-Resource Languages",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2307.12835v1",
+    "title": "Joint Dropout: Improving Generalizability in Low-Resource Neural Machine Translation through Phrase Pair Variables",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2404.02392v1",
+    "title": "Low-resource neural machine translation with morphological modeling",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2410.10063v1",
+    "title": "Ukrainian-to-English folktale corpus: Parallel corpus creation and augmentation for machine translation in low-resource languages",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2309.13222v1",
+    "title": "Hindi to English: Transformer-Based Neural Machine Translation",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2303.01793v1",
+    "title": "Exploiting Language Relatedness in Machine Translation Through Domain Adaptation Techniques",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2403.19399v3",
+    "title": "KazParC: Kazakh Parallel Corpus for Machine Translation",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2407.08819v1",
+    "title": "Rule-Based, Neural and LLM Back-Translation: Comparative Insights from a Variant of Ladin",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2407.05189v1",
+    "title": "Enhancing Language Learning through Technology: Introducing a New English-Azerbaijani (Arabic Script) Parallel Corpus",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2410.17728v2",
+    "title": "Dialectal and Low-Resource Machine Translation for Aromanian",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2302.00321v1",
+    "title": "An Evaluation of Persian-English Machine Translation Datasets with Transformers",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2302.09611v1",
+    "title": "Exploring the Potential of Machine Translation for Generating Named Entity Datasets: A Case Study between Persian and English",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2407.16470v3",
+    "title": "Machine Translation Hallucination Detection for Low and High Resource Languages using Large Language Models",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2403.19161v1",
+    "title": "Improving Vietnamese-English Medical Machine Translation",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2402.13917v2",
+    "title": "Could We Have Had Better Multilingual LLMs If English Was Not the Central Language?",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2411.06402v1",
+    "title": "Fineweb-Edu-Ar: Machine-translated Corpus to Support Arabic Small Language Models",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2310.14644v1",
+    "title": "Multilingual k-Nearest-Neighbor Machine Translation",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2312.13179v1",
+    "title": "Contextual Code Switching for Machine Translation using Language Models",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2406.02517v2",
+    "title": "Deterministic Reversible Data Augmentation for Neural Machine Translation",
+    "grade": 1
+   }
+  ]
+ },
+ {
+  "id": "K2",
+  "type": "keyword",
+  "query": "biomedical clinical text",
+  "intent": "Papers applying NLP to medicine: clinical notes, medical QA, medical dialogue, medical translation.",
+  "why_hard": "The relevant papers are spread over four sub-topics (QA, summarization, dialogue, translation) and use different words: patient, EHR, nursing, medical, health. 'text' matches everything.",
+  "relevant": [
+   {
+    "arxiv_id": "2408.16440v2",
+    "title": "Instruction-tuned Large Language Models for Machine Translation in the Medical Domain",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2403.19161v1",
+    "title": "Improving Vietnamese-English Medical Machine Translation",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2310.14602v2",
+    "title": "Generative Pre-trained Transformer for Vietnamese Community-based COVID-19 Question Answering",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2501.05464v2",
+    "title": "LLM-MedQA: Enhancing Medical Question Answering through Case Studies in Large Language Models",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2401.07510v3",
+    "title": "Developing ChatGPT for Biology and Medicine: A Complete Review of Biomedical Question Answering",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2402.17887v4",
+    "title": "JMLR: Joint Medical LLM and Retrieval Training for Enhancing Reasoning and Professional Question Answering Capability",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2310.18652v2",
+    "title": "EHRXQA: A Multi-Modal Question Answering Dataset for Electronic Health Records with Chest X-ray Images",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2407.08662v1",
+    "title": "Uncertainty Estimation of Large Language Models in Medical Question Answering",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2304.14454v3",
+    "title": "PMC-LLaMA: Towards Building Open-source Language Models for Medicine",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2308.04028v1",
+    "title": "Top K Relevant Passage Retrieval for Biomedical Question Answering",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2407.14000v1",
+    "title": "Clinical Reading Comprehension with Encoder-Decoder Models Enhanced by Direct Preference Optimization",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2405.06673v2",
+    "title": "Overview of the EHRSQL 2024 Shared Task on Reliable Text-to-SQL Modeling on Electronic Health Records",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2406.06573v2",
+    "title": "MedFuzz: Exploring the Robustness of Large Language Models in Medical Question Answering",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2303.10328v1",
+    "title": "Revisiting Automatic Question Summarization Evaluation in the Biomedical Domain",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2306.04328v1",
+    "title": "IUTEAM1 at MEDIQA-Chat 2023: Is simple fine tuning effective for multilayer summarization of clinical conversations?",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2306.17384v1",
+    "title": "SummQA at MEDIQA-Chat 2023:In-Context Learning with GPT-4 for Medical Summarization",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2306.05317v1",
+    "title": "CUED at ProbSum 2023: Hierarchical Ensemble of Summarization Models",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2408.12095v2",
+    "title": "uMedSum: A Unified Framework for Advancing Medical Abstractive Summarization",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2406.15888v2",
+    "title": "Real-time Speech Summarization for Medical Conversations",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2408.14418v3",
+    "title": "MEDSAGE: Enhancing Robustness of Medical Dialogue Summarization to ASR Errors with LLM-generated Synthetic Dialogues",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2407.04125v2",
+    "title": "Query-Guided Self-Supervised Summarization of Nursing Notes",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2308.08147v1",
+    "title": "MDDial: A Multi-turn Differential Diagnosis Dialogue Dataset with Reliability Evaluation",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2406.13934v1",
+    "title": "Reasoning Like a Doctor: Improving Medical Dialogue Systems via Diagnostic Reasoning Process Alignment",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2405.10630v1",
+    "title": "Medical Dialogue: A Survey of Categories, Methods, Evaluation and Challenges",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2306.02923v2",
+    "title": "MidMed: Towards Mixed-Type Dialogues for Medical Consultation",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2402.05547v2",
+    "title": "Benchmarking Large Language Models on Communicative Medical Coaching: a Novel System and Dataset",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2305.11508v2",
+    "title": "PlugMed: Improving Specificity in Patient-Centered Medical Dialogue Generation using In-Context Learning",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2311.03510v1",
+    "title": "Spoken Dialogue System for Medical Prescription Acquisition on Smartphone: Development, Corpus and Evaluation",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2412.15547v1",
+    "title": "NGQA: A Nutritional Graph Question Answering Benchmark for Personalized Health-aware Nutritional Reasoning",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2402.19052v1",
+    "title": "Exploring the Efficacy of Large Language Models in Summarizing Mental Health Counseling Sessions: A Benchmark Study",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2412.12040v2",
+    "title": "How Private are Language Models in Abstractive Summarization?",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2312.04262v2",
+    "title": "PsyChat: A Client-Centric Dialogue System for Mental Health Support",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2301.09412v1",
+    "title": "Deep Learning Mental Health Dialogue System",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2402.12738v1",
+    "title": "Can Large Language Models be Used to Provide Psychological Counselling? An Analysis of GPT-4-Generated Responses Using Role-play Dialogues",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2307.07544v1",
+    "title": "A Dialogue System for Assessing Activities of Daily Living: Improving Consistency with Grounded Knowledge",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2404.08888v1",
+    "title": "Towards Enhancing Health Coaching Dialogue in Low-Resource Settings",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2411.00604v1",
+    "title": "ConvCounsel: A Conversational Dataset for Student Counseling",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2310.18354v1",
+    "title": "A Review of Reinforcement Learning for Natural Language Processing, and Applications in Healthcare",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2310.08017v1",
+    "title": "Harnessing Large Language Models' Empathetic Response Generation Capabilities for Online Mental Health Counselling Support",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2305.08200v1",
+    "title": "A Cognitive Stimulation Dialogue System with Multi-source Knowledge Fusion for Elders with Cognitive Impairment",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2403.15737v1",
+    "title": "Few-shot Dialogue Strategy Learning for Motivational Interviewing via Inductive Reasoning",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2305.00450v3",
+    "title": "SMILE: Single-turn to Multi-turn Inclusive Language Expansion via ChatGPT for Mental Health Support",
+    "grade": 1
+   }
+  ]
+ },
+ {
+  "id": "K3",
+  "type": "keyword",
+  "query": "knowledge graph question answering",
+  "intent": "Papers that answer questions using a knowledge graph or knowledge base.",
+  "why_hard": "'question answering' alone matches 110 papers and 'knowledge' is used loosely (knowledge-grounded, external knowledge). Some relevant papers say KBQA or SPARQL instead of knowledge graph.",
+  "relevant": [
+   {
+    "arxiv_id": "2303.07992v3",
+    "title": "Can ChatGPT Replace Traditional KBQA Models? An In-depth Analysis of the Question Answering Performance of the GPT LLM Family",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2311.07509v1",
+    "title": "A Benchmark to Understand the Role of Knowledge Graphs on Large Language Model's Accuracy for Question Answering on Enterprise SQL Databases",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2406.02110v1",
+    "title": "UniOQA: A Unified Framework for Knowledge Graph Question Answering with Large Language Models",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2307.16214v1",
+    "title": "Question Answering with Deep Neural Networks for Semi-Structured Heterogeneous Genealogical Knowledge Graphs",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2303.13351v3",
+    "title": "DBLP-QuAD: A Question Answering Dataset over the DBLP Scholarly Knowledge Graph",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2301.04752v1",
+    "title": "Semantic Web Enabled Geographic Question Answering Framework: GeoTR",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2308.04800v1",
+    "title": "ADMUS: A Progressive Question Answering Framework Adaptable to Multiple Knowledge Sources",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2409.19753v4",
+    "title": "CoTKR: Chain-of-Thought Enhanced Knowledge Rewriting for Complex Knowledge Graph Question Answering",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2311.02956v1",
+    "title": "In-Context Learning for Knowledge Base Question Answering for Unmanned Systems based on Large Language Models",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2402.11542v2",
+    "title": "Question Answering Over Spatio-Temporal Knowledge Graph",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2412.02788v2",
+    "title": "Hybrid-SQuAD: Hybrid Scholarly Question Answering Dataset",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2412.15547v1",
+    "title": "NGQA: A Nutritional Graph Question Answering Benchmark for Personalized Health-aware Nutritional Reasoning",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2401.01711v1",
+    "title": "Evaluating Large Language Models in Semantic Parsing for Conversational Question Answering over Knowledge Graphs",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2305.18742v1",
+    "title": "Graph Reasoning for Question Answering with Triplet Retrieval",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2305.14211v1",
+    "title": "Towards Graph-hop Retrieval and Reasoning in Complex Question Answering over Textual Database",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2305.05936v1",
+    "title": "Multi-hop Commonsense Knowledge Injection Framework for Zero-Shot Commonsense Question Answering",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2401.14640v2",
+    "title": "Can LLMs Evaluate Complex Attribution in QA? Automatic Benchmarking using Knowledge Graphs",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2304.13010v2",
+    "title": "Unstructured and structured data: Can we have the best of both worlds with large language models?",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2304.00592v1",
+    "title": "PK-Chat: Pointer Network Guided Knowledge Driven Generative Dialogue Model",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2408.01088v2",
+    "title": "Bridging Information Gaps in Dialogues With Grounded Exchanges Using Knowledge Graphs",
+    "grade": 1
+   }
+  ]
+ },
+ {
+  "id": "K4",
+  "type": "keyword",
+  "query": "dialogue meeting summarization",
+  "intent": "Papers that summarize conversations: meetings, chats, debates, medical conversations.",
+  "why_hard": "Two big sub-topics meet here. 'dialogue' pulls in 110 dialogue-system papers and 'summarization' pulls in 110 summarization papers, but only their intersection is relevant.",
+  "relevant": [
+   {
+    "arxiv_id": "2310.10981v3",
+    "title": "Instructive Dialogue Summarization with Query Aggregations",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2305.05280v2",
+    "title": "VCSUM: A Versatile Chinese Meeting Summarization Dataset",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2312.04843v1",
+    "title": "FREDSum: A Dialogue Summarization Corpus for French Political Debates",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2403.04073v1",
+    "title": "Semi-Supervised Dialogue Abstractive Summarization via High-Quality Pseudolabel Selection",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2305.15894v1",
+    "title": "Private Meeting Summarization Without Performance Loss",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2311.18041v1",
+    "title": "Zero-shot Conversational Summarization Evaluations with small Large Language Models",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2402.16986v1",
+    "title": "Long Dialog Summarization: An Analysis",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2402.01510v2",
+    "title": "A Hybrid Strategy for Chat Transcript Summarization",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2306.04328v1",
+    "title": "IUTEAM1 at MEDIQA-Chat 2023: Is simple fine tuning effective for multilayer summarization of clinical conversations?",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2402.06907v1",
+    "title": "Investigating Consistency in Query-Based Meeting Summarization: A Comparative Study of Different Embedding Methods",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2410.06520v1",
+    "title": "A Novel LLM-based Two-stage Summarization Approach for Long Dialogues",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2305.07988v2",
+    "title": "Reconstruct Before Summarize: An Efficient Two-Step Framework for Condensing and Summarizing Meeting Transcripts",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2405.09765v1",
+    "title": "Unsupervised Extractive Dialogue Summarization in Hyperdimensional Space",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2306.17384v1",
+    "title": "SummQA at MEDIQA-Chat 2023:In-Context Learning with GPT-4 for Medical Summarization",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2311.08705v1",
+    "title": "Evaluating Robustness of Dialogue Summarization Models in the Presence of Naturally Occurring Variations",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2310.10285v1",
+    "title": "Multi-Stage Pre-training Enhanced by ChatGPT for Multi-Scenario Multi-Domain Dialogue Summarization",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2406.14709v1",
+    "title": "Factual Dialogue Summarization via Learning from Large Language Models",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2406.15888v2",
+    "title": "Real-time Speech Summarization for Medical Conversations",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2405.11055v3",
+    "title": "Leveraging Discourse Structure for Extractive Meeting Summarization",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2402.19052v1",
+    "title": "Exploring the Efficacy of Large Language Models in Summarizing Mental Health Counseling Sessions: A Benchmark Study",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2311.04292v1",
+    "title": "Aspect-based Meeting Transcript Summarization: A Two-Stage Approach with Weak Supervision on Sentence Classification",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2408.14418v3",
+    "title": "MEDSAGE: Enhancing Robustness of Medical Dialogue Summarization to ASR Errors with LLM-generated Synthetic Dialogues",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2407.11919v1",
+    "title": "What's Wrong? Refining Meeting Summaries with LLM Feedback",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2301.02284v1",
+    "title": "Unsupervised Broadcast News Summarization; a comparative study on Maximal Marginal Relevance (MMR) and Latent Semantic Analysis (LSA)",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2310.10570v6",
+    "title": "On Context Utilization in Summarization with Large Language Models",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2408.06576v2",
+    "title": "CTISum: A New Benchmark Dataset For Cyber Threat Intelligence Summarization",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2304.14543v1",
+    "title": "Discourse over Discourse: The Need for an Expanded Pragmatic Focus in Conversational AI",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2410.07495v2",
+    "title": "PublicHearingBR: A Brazilian Portuguese Dataset of Public Hearing Transcripts for Summarization of Long Documents",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2412.12040v2",
+    "title": "How Private are Language Models in Abstractive Summarization?",
+    "grade": 1
+   }
+  ]
+ },
+ {
+  "id": "K5",
+  "type": "keyword",
+  "query": "multimodal vision language models",
+  "intent": "Papers that combine text with images, video or documents-as-images.",
+  "why_hard": "'language models' appears in nearly every paper, so two of the four words are noise. Relevant papers often say visual, image, video or chart instead of 'vision'.",
+  "relevant": [
+   {
+    "arxiv_id": "2405.12669v2",
+    "title": "A Survey on Multi-modal Machine Translation: Tasks, Methods and Challenges",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2306.07198v1",
+    "title": "A Survey of Vision-Language Pre-training from the Lens of Multimodal Machine Translation",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2403.03045v1",
+    "title": "Adding Multimodal Capabilities to a Text-only Translation Model",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2403.03014v1",
+    "title": "The Case for Evaluating Multimodal Translation Models on Text Datasets",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2410.14179v2",
+    "title": "MultiChartQA: Benchmarking Vision-Language Models on Multi-Chart Problems",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2302.11752v5",
+    "title": "EVJVQA Challenge: Multilingual Visual Question Answering",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2501.06189v1",
+    "title": "A Multimodal Social Agent",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2407.12841v2",
+    "title": "Black-box Model Ensembling for Textual and Visual Question Answering via Information Fusion",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2302.11713v5",
+    "title": "Can Pre-trained Vision and Language Models Answer Visual Information-Seeking Questions?",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2411.19941v1",
+    "title": "Perception Test 2024: Challenge Summary and a Novel Hour-Long VideoQA Benchmark",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2305.17690v1",
+    "title": "HaVQA: A Dataset for Visual Question Answering and Multimodal Research in Hausa Language",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2401.03901v1",
+    "title": "STAIR: Spatial-Temporal Reasoning with Auditable Intermediate Results for Video Question Answering",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2412.05821v2",
+    "title": "An Entailment Tree Generation Approach for Multimodal Multi-Hop Question Answering with Mixture-of-Experts and Iterative Feedback Mechanism",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2406.07476v3",
+    "title": "VideoLLaMA 2: Advancing Spatial-Temporal Modeling and Audio Understanding in Video-LLMs",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2406.07544v2",
+    "title": "Situational Awareness Matters in 3D Vision Language Reasoning",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2310.18652v2",
+    "title": "EHRXQA: A Multi-Modal Question Answering Dataset for Electronic Health Records with Chest X-ray Images",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2305.03204v1",
+    "title": "VideoOFA: Two-Stage Pre-Training for Video-to-Text Generation",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2305.18565v1",
+    "title": "PaLI-X: On Scaling up a Multilingual Vision and Language Model",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2405.14974v3",
+    "title": "LOVA3: Learning to Visual Question Answering, Asking and Assessment",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2305.04183v1",
+    "title": "OpenViVQA: Task, Dataset, and Multimodal Fusion Models for Visual Question Answering in Vietnamese",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2302.06560v1",
+    "title": "Large Scale Multi-Lingual Multi-Modal Summarization Dataset",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2308.11351v2",
+    "title": "MMAPS: End-to-End Multi-Grained Multi-Modal Attribute-Aware Product Summarization",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2305.11503v1",
+    "title": "A Topic-aware Summarization Framework with Different Modal Side Information",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2305.10512v2",
+    "title": "IMAD: IMage-Augmented multi-modal Dialogue",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2410.14141v2",
+    "title": "Coherence-Driven Multimodal Safety Dialogue with Active Learning for Embodied Agents",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2406.08068v2",
+    "title": "Large Language Models Meet Text-Centric Multimodal Sentiment Analysis: A Survey",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2403.19454v1",
+    "title": "JDocQA: Japanese Document Question Answering Dataset for Generative Language Models",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2308.10959v2",
+    "title": "DocPrompt: Large-scale continue pretrain for zero-shot and few-shot document question answering",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2404.06162v3",
+    "title": "Characterizing Multimodal Long-form Summarization: A Case Study on Financial Reports",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2407.01897v1",
+    "title": "Proposal Report for the 2nd SciCAP Competition 2024",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2312.12808v1",
+    "title": "Enhancing Consistency in Multimodal Dialogue System Using LLM with Dialogue Scenario",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2303.07316v1",
+    "title": "FaceChat: An Emotion-Aware Face-to-face Dialogue Framework",
+    "grade": 1
+   }
+  ]
+ },
+ {
+  "id": "N1",
+  "type": "natural language",
+  "query": "How can we measure whether an automatically generated summary is good?",
+  "intent": "Papers on evaluating summaries: metrics, human judgments, benchmarks of quality.",
+  "why_hard": "The words that carry the meaning in the papers (evaluation, metric, ROUGE, factuality) are not in the question. 'measure', 'good' and 'generated' are weak, common words.",
+  "relevant": [
+   {
+    "arxiv_id": "2303.10328v1",
+    "title": "Revisiting Automatic Question Summarization Evaluation in the Biomedical Domain",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2311.18041v1",
+    "title": "Zero-shot Conversational Summarization Evaluations with small Large Language Models",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2403.02270v3",
+    "title": "FENICE: Factuality Evaluation of summarization based on Natural language Inference and Claim Extraction",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2311.09184v2",
+    "title": "Benchmarking Generation and Evaluation Capabilities of Large Language Models for Instruction Controllable Summarization",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2310.18122v2",
+    "title": "OpinSummEval: Revisiting Automated Evaluation for Opinion Summarization",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2407.00747v1",
+    "title": "A Comparative Study of Quality Evaluation Methods for Text Summarization",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2402.19052v1",
+    "title": "Exploring the Efficacy of Large Language Models in Summarizing Mental Health Counseling Sessions: A Benchmark Study",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2311.11552v1",
+    "title": "Exploring Prompting Large Language Models as Explainable Metrics",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2408.16966v2",
+    "title": "UserSumBench: A Benchmark Framework for Evaluating User Summarization Approaches",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2402.18756v1",
+    "title": "How Much Annotation is Needed to Compare Summarization Models?",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2305.02300v1",
+    "title": "Evaluating the Efficacy of Length-Controllable Machine Translation",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2406.11289v1",
+    "title": "A Systematic Survey of Text Summarization: From Statistical Methods to Large Language Models",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2305.04853v2",
+    "title": "The Current State of Summarization",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2305.01951v3",
+    "title": "Can LMs Generalize to Future Data? An Empirical Analysis on Text Summarization",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2306.01248v2",
+    "title": "How Ready are Pre-trained Abstractive Models and LLMs for Legal Case Judgement Summarization?",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2407.12848v2",
+    "title": "Applicability of Large Language Models and Generative Models for Legal Case Judgement Summarization",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2409.02413v1",
+    "title": "Abstractive Text Summarization: State of the Art, Challenges, and Improvements",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2306.11518v2",
+    "title": "One model to rule them all: ranking Slovene summarizers",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2402.06907v1",
+    "title": "Investigating Consistency in Query-Based Meeting Summarization: A Comparative Study of Different Embedding Methods",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2309.08047v3",
+    "title": "Bias in News Summarization: Measures, Pitfalls and Corpora",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2310.08764v1",
+    "title": "Calibrating Likelihoods towards Consistency in Summarization Models",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2311.09212v3",
+    "title": "Controllable Text Summarization: Unraveling Challenges, Approaches, and Prospects -- A Survey",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2301.07095v1",
+    "title": "On the State of German (Abstractive) Text Summarization",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2310.09411v1",
+    "title": "Surveying the Landscape of Text Summarization with Deep Learning: A Comprehensive Review",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2410.00409v1",
+    "title": "AlignSum: Data Pyramid Hierarchical Fine-tuning for Aligning with Human Summarization Preference",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2407.11919v1",
+    "title": "What's Wrong? Refining Meeting Summaries with LLM Feedback",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2410.15687v1",
+    "title": "DomainSum: A Hierarchical Benchmark for Fine-Grained Domain Shift in Abstractive Text Summarization",
+    "grade": 1
+   }
+  ]
+ },
+ {
+  "id": "N2",
+  "type": "natural language",
+  "query": "Which question answering resources exist for languages other than English?",
+  "intent": "QA datasets, benchmarks or systems for non-English languages.",
+  "why_hard": "It is a negative condition ('other than English'). A bag-of-words engine sees 'English' as something to match. The relevant papers name the language (Bengali, Hausa, Marathi) which the query does not.",
+  "relevant": [
+   {
+    "arxiv_id": "2404.19254v1",
+    "title": "Suvach -- Generated Hindi QA benchmark",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2410.10229v1",
+    "title": "BanglaQuAD: A Bengali Open-domain Question Answering Dataset",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2309.15779v1",
+    "title": "Question answering using deep learning in low resource Indian language Marathi",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2403.19454v1",
+    "title": "JDocQA: Japanese Document Question Answering Dataset for Generative Language Models",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2310.14602v2",
+    "title": "Generative Pre-trained Transformer for Vietnamese Community-based COVID-19 Question Answering",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2404.17010v1",
+    "title": "Türkçe Dil Modellerinin Performans Karşılaştırması Performance Comparison of Turkish Language Models",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2410.03923v1",
+    "title": "Question-Answering System for Bangla: Fine-tuning BERT-Bangla for a Closed Domain",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2302.11752v5",
+    "title": "EVJVQA Challenge: Multilingual Visual Question Answering",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2309.10945v1",
+    "title": "Benchmarks for Pirá 2.0, a Reading Comprehension Dataset about the Ocean, the Brazilian Coast, and Climate Change",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2403.17848v1",
+    "title": "ArabicaQA: A Comprehensive Dataset for Arabic Question Answering",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2305.17690v1",
+    "title": "HaVQA: A Dataset for Visual Question Answering and Multimodal Research in Hausa Language",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2412.20212v1",
+    "title": "Building a Rich Dataset to Empower the Persian Question Answering Systems",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2301.04752v1",
+    "title": "Semantic Web Enabled Geographic Question Answering Framework: GeoTR",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2308.09862v3",
+    "title": "Breaking Language Barriers: A Question Answering Dataset for Hindi and Marathi",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2404.13364v1",
+    "title": "MahaSQuAD: Bridging Linguistic Divides in Marathi Question-Answering",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2305.04183v1",
+    "title": "OpenViVQA: Task, Dataset, and Multimodal Fusion Models for Visual Question Answering in Vietnamese",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2412.10104v2",
+    "title": "RETQA: A Large-Scale Open-Domain Tabular Question Answering Dataset for Real Estate Sector",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2406.02110v1",
+    "title": "UniOQA: A Unified Framework for Knowledge Graph Question Answering with Large Language Models",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2309.09070v1",
+    "title": "NOWJ1@ALQAC 2023: Enhancing Legal Task Performance with Classic Statistical Models and Pre-trained Language Models",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2309.05500v1",
+    "title": "NeCo@ALQAC 2023: Legal Domain Knowledge Acquisition for Low-Resource Languages through Data Enrichment",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2406.02060v1",
+    "title": "I've got the \"Answer\"! Interpretation of LLMs Hidden States in Question Answering",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2308.16687v2",
+    "title": "DictaBERT: A State-of-the-Art BERT Suite for Modern Hebrew",
+    "grade": 1
+   }
+  ]
+ },
+ {
+  "id": "N3",
+  "type": "natural language",
+  "query": "How do I build a chatbot that helps users complete tasks such as booking a hotel?",
+  "intent": "Papers on task-oriented dialogue: state tracking, slots, intents, policies, user simulators.",
+  "why_hard": "The papers call this 'task-oriented dialogue', 'slot' and 'MultiWOZ'. The query uses everyday words (chatbot, booking, hotel), so there is a vocabulary gap.",
+  "relevant": [
+   {
+    "arxiv_id": "2312.13871v2",
+    "title": "Evaluating Task-oriented Dialogue Systems: A Systematic Review of Measures, Constructs and their Operationalisations",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2308.15053v3",
+    "title": "Adapting Text-based Dialogue State Tracker for Spoken Dialogues",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2405.09744v1",
+    "title": "Many Hands Make Light Work: Task-Oriented Dialogue System with Module-Based Mixture-of-Experts",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2306.01579v1",
+    "title": "EmoUS: Simulating User Emotions in Task-Oriented Dialogues",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2410.13385v1",
+    "title": "On the Use of Audio to Improve Dialogue Policies",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2306.00858v1",
+    "title": "Adversarial learning of neural user simulators for dialogue policy optimisation",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2403.17319v1",
+    "title": "JMultiWOZ: A Large-Scale Japanese Multi-Domain Task-Oriented Dialogue Dataset",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2402.12234v1",
+    "title": "Task-Oriented Dialogue with In-Context Learning",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2311.09390v2",
+    "title": "LEEETs-Dial: Linguistic Entrainment in End-to-End Task-oriented Dialogue systems",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2310.20479v1",
+    "title": "Multi-User MultiWOZ: Task-Oriented Dialogues among Multiple Users",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2309.08827v1",
+    "title": "S3-DST: Structured Open-Domain Dialogue Segmentation and State Tracking in the Era of LLMs",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2304.00884v1",
+    "title": "Dialog-to-Actions: Building Task-Oriented Dialogue System via Action-Level Generation",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2305.13710v1",
+    "title": "Using Textual Interface to Align External Knowledge for End-to-End Task-Oriented Dialogue Systems",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2305.16106v1",
+    "title": "Multijugate Dual Learning for Low-Resource Task-Oriented Dialogue System",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2408.09857v1",
+    "title": "TaSL: Continual Dialog State Tracking via Task Skill Localization and Consolidation",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2404.15219v2",
+    "title": "Unsupervised End-to-End Task-Oriented Dialogue with LLMs: The Power of the Noisy Channel",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2401.00811v1",
+    "title": "PerSHOP -- A Persian dataset for shopping dialogue systems modeling",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2305.13690v1",
+    "title": "Towards Asking Clarification Questions for Information Seeking on Task-Oriented Dialogues",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2401.09343v2",
+    "title": "Efficient slot labelling",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2305.13721v3",
+    "title": "Continual Dialogue State Tracking via Example-Guided Question Answering",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2310.08885v1",
+    "title": "InstructTODS: Large Language Models for End-to-End Task-Oriented Dialogue Systems",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2412.07515v1",
+    "title": "CoPrUS: Consistency Preserving Utterance Synthesis towards more realistic benchmark dialogues",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2306.03959v1",
+    "title": "Leveraging Explicit Procedural Instructions for Data-Efficient Action Prediction",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2310.14970v1",
+    "title": "Towards LLM-driven Dialogue State Tracking",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2410.11239v1",
+    "title": "HR-Agent: A Task-Oriented Dialogue (TOD) LLM Agent Tailored for HR Applications",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2303.01593v2",
+    "title": "QAID: Question Answering Inspired Few-shot Intent Detection",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2311.16789v2",
+    "title": "A Survey of the Evolution of Language Model-Based Dialogue Systems: Data, Task and Models",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2402.18013v2",
+    "title": "A Survey on Recent Advances in LLM-Based Multi-turn Dialogue Systems",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2312.12808v1",
+    "title": "Enhancing Consistency in Multimodal Dialogue System Using LLM with Dialogue Scenario",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2303.05034v1",
+    "title": "Multi-Stage Coarse-to-Fine Contrastive Learning for Conversation Intent Induction",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2305.12594v1",
+    "title": "Modeling User Satisfaction Dynamics in Dialogue via Hawkes Process",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2306.00482v1",
+    "title": "Inspecting Spoken Language Understanding from Kids for Basic Math Learning at Home",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2307.09021v1",
+    "title": "Towards a Neural Era in Dialogue Management for Collaboration: A Literature Survey",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2412.16943v1",
+    "title": "A Career Interview Dialogue System using Large Language Model-based Dynamic Slot Generation",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2402.14155v1",
+    "title": "Can Similarity-Based Domain-Ordering Reduce Catastrophic Forgetting for Intent Recognition?",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2303.04134v2",
+    "title": "A Hybrid Architecture for Out of Domain Intent Detection and Intent Discovery",
+    "grade": 1
+   }
+  ]
+ },
+ {
+  "id": "N4",
+  "type": "natural language",
+  "query": "Can looking up external documents help a language model give better answers?",
+  "intent": "Papers on retrieval-augmented generation and retrieval for QA or dialogue.",
+  "why_hard": "The technical name (retrieval-augmented generation, RAG) is described but never said. 'language model', 'answers' and 'documents' match hundreds of papers.",
+  "relevant": [
+   {
+    "arxiv_id": "2408.10808v2",
+    "title": "ColBERT Retrieval and Ensemble Response Scoring for Language Model Question Answering",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2404.14760v2",
+    "title": "Retrieval Augmented Generation for Domain-specific Question Answering",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2402.17887v4",
+    "title": "JMLR: Joint Medical LLM and Retrieval Training for Enhancing Reasoning and Professional Question Answering Capability",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2412.08985v4",
+    "title": "KnowShiftQA: How Robust are RAG Systems when Textbook Knowledge Shifts in K-12 Education?",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2410.23511v2",
+    "title": "Dynamic Strategy Planning for Efficient Question Answering with Large Language Models",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2410.17952v2",
+    "title": "SimRAG: Self-Improving Retrieval-Augmented Generation for Adapting Large Language Models to Specialized Domains",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2408.04259v2",
+    "title": "EfficientRAG: Efficient Retriever for Multi-Hop Question Answering",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2312.11036v1",
+    "title": "UniGen: A Unified Generative Framework for Retrieval and Question Answering with Large Language Models",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2412.03736v2",
+    "title": "Domain-specific Question Answering with Hybrid Search",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2310.13028v2",
+    "title": "Reliable Academic Conference Question Answering: A Study Based on Large Language Model",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2408.01084v2",
+    "title": "Adaptive Contrastive Decoding in Retrieval-Augmented Generation for Handling Noisy Contexts",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2405.20654v2",
+    "title": "Passage-specific Prompt Tuning for Passage Reranking in Question Answering with Large Language Models",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2412.16500v3",
+    "title": "Speech Retrieval-Augmented Generation without Automatic Speech Recognition",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2308.04028v1",
+    "title": "Top K Relevant Passage Retrieval for Biomedical Question Answering",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2410.08623v1",
+    "title": "Retrieving Contextual Information for Long-Form Question Answering using Weak Supervision",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2411.11344v3",
+    "title": "Mitigating Knowledge Conflicts in Language Model-Driven Question Answering",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2403.19889v1",
+    "title": "Towards a Robust Retrieval-Based Summarization System",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2401.06811v1",
+    "title": "UniRQR: A Unified Model for Retrieval Decision, Query, and Response Generation in Internet-Based Knowledge Dialogue Systems",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2304.07849v3",
+    "title": "ChatPLUG: Open-Domain Generative Dialogue System with Internet-Augmented Instruction Tuning for Digital Human",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2405.15070v1",
+    "title": "Optimizing example selection for retrieval-augmented machine translation with translation memories",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2410.14057v1",
+    "title": "Towards Cross-Cultural Machine Translation with Retrieval-Augmented Generation from Multilingual Knowledge Graphs",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2406.02110v1",
+    "title": "UniOQA: A Unified Framework for Knowledge Graph Question Answering with Large Language Models",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2305.14211v1",
+    "title": "Towards Graph-hop Retrieval and Reasoning in Complex Question Answering over Textual Database",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2409.19753v4",
+    "title": "CoTKR: Chain-of-Thought Enhanced Knowledge Rewriting for Complex Knowledge Graph Question Answering",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2304.13010v2",
+    "title": "Unstructured and structured data: Can we have the best of both worlds with large language models?",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2305.18742v1",
+    "title": "Graph Reasoning for Question Answering with Triplet Retrieval",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2309.05500v1",
+    "title": "NeCo@ALQAC 2023: Legal Domain Knowledge Acquisition for Low-Resource Languages through Data Enrichment",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2302.05888v1",
+    "title": "Position Matters! Empirical Study of Order Effect in Knowledge-grounded Dialogue",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2310.08840v1",
+    "title": "Large Language Models as Source Planner for Personalized Knowledge-grounded Dialogue",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2310.08372v3",
+    "title": "Improving Factual Consistency for Knowledge-Grounded Dialogue Systems via Knowledge Enhancement and Alignment",
+    "grade": 1
+   }
+  ]
+ },
+ {
+  "id": "N5",
+  "type": "natural language",
+  "query": "How can we stop models from making up facts that are not in the source?",
+  "intent": "Papers on detecting or reducing hallucination and factual inconsistency.",
+  "why_hard": "The key word 'hallucination' is missing from the query. The same problem appears in translation, summarization, QA and dialogue, so no single sub-topic covers it.",
+  "relevant": [
+   {
+    "arxiv_id": "2402.13331v1",
+    "title": "Enhanced Hallucination Detection in Neural Machine Translation through Simple Detector Aggregation",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2303.16104v1",
+    "title": "Hallucinations in Large Multilingual Translation Models",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2407.16470v3",
+    "title": "Machine Translation Hallucination Detection for Low and High Resource Languages using Large Language Models",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2407.08662v1",
+    "title": "Uncertainty Estimation of Large Language Models in Medical Question Answering",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2411.11344v3",
+    "title": "Mitigating Knowledge Conflicts in Language Model-Driven Question Answering",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2403.02270v3",
+    "title": "FENICE: Factuality Evaluation of summarization based on Natural language Inference and Claim Extraction",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2310.08764v1",
+    "title": "Calibrating Likelihoods towards Consistency in Summarization Models",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2408.12095v2",
+    "title": "uMedSum: A Unified Framework for Advancing Medical Abstractive Summarization",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2310.16176v3",
+    "title": "Correction with Backtracking Reduces Hallucination in Summarization",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2406.14709v1",
+    "title": "Factual Dialogue Summarization via Learning from Large Language Models",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2409.18618v3",
+    "title": "Model-based Preference Optimization in Abstractive Summarization without Human Feedback",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2310.08372v3",
+    "title": "Improving Factual Consistency for Knowledge-Grounded Dialogue Systems via Knowledge Enhancement and Alignment",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2404.14760v2",
+    "title": "Retrieval Augmented Generation for Domain-specific Question Answering",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2402.17887v4",
+    "title": "JMLR: Joint Medical LLM and Retrieval Training for Enhancing Reasoning and Professional Question Answering Capability",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2405.17980v1",
+    "title": "Peering into the Mind of Language Models: An Approach for Attribution in Contextual Question Answering",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2302.09664v3",
+    "title": "Semantic Uncertainty: Linguistic Invariances for Uncertainty Estimation in Natural Language Generation",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2408.01084v2",
+    "title": "Adaptive Contrastive Decoding in Retrieval-Augmented Generation for Handling Noisy Contexts",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2401.14640v2",
+    "title": "Can LLMs Evaluate Complex Attribution in QA? Automatic Benchmarking using Knowledge Graphs",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2406.02060v1",
+    "title": "I've got the \"Answer\"! Interpretation of LLMs Hidden States in Question Answering",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2305.14835v2",
+    "title": "SummIt: Iterative Text Summarization via ChatGPT",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2407.11919v1",
+    "title": "What's Wrong? Refining Meeting Summaries with LLM Feedback",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2304.00592v1",
+    "title": "PK-Chat: Pointer Network Guided Knowledge Driven Generative Dialogue Model",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2307.07544v1",
+    "title": "A Dialogue System for Assessing Activities of Daily Living: Improving Consistency with Grounded Knowledge",
+    "grade": 1
+   }
+  ]
+ },
+ {
+  "id": "A1",
+  "type": "ambiguous",
+  "query": "MT metrics",
+  "intent": "MT = machine translation. Papers on measuring translation quality.",
+  "why_hard": "MT means machine translation but also multi-turn (as in the MT-Bench benchmark), and 'metrics' appears in the evaluation section of almost every paper. Papers that merely report BLEU look similar to papers about metrics.",
+  "relevant": [
+   {
+    "arxiv_id": "2305.02300v1",
+    "title": "Evaluating the Efficacy of Length-Controllable Machine Translation",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2301.12699v1",
+    "title": "KG-BERTScore: Incorporating Knowledge Graph into BERTScore for Reference-Free Machine Translation Evaluation",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2412.01340v3",
+    "title": "A 2-step Framework for Automated Literary Translation Evaluation: Its Promises and Pitfalls",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2306.15399v1",
+    "title": "Quality Estimation of Machine Translated Texts based on Direct Evidence from Training Data",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2306.13041v2",
+    "title": "Towards Explainable Evaluation Metrics for Machine Translation",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2307.03131v2",
+    "title": "BLEURT Has Universal Translations: An Analysis of Automatic Metrics by Minimum Risk Training",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2303.16618v3",
+    "title": "Reference-less Analysis of Context Specificity in Translation with Personalised Language Models",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2404.14443v1",
+    "title": "Evaluation of Machine Translation Based on Semantic Dependencies and Keywords",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2401.06568v2",
+    "title": "Lost in the Source Language: How Large Language Models Evaluate the Quality of Machine Translation",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2311.05350v1",
+    "title": "There's no Data Like Better Data: Using QE Metrics for MT Data Filtering",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2406.13363v1",
+    "title": "Evaluating Structural Generalization in Neural Machine Translation",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2402.13331v1",
+    "title": "Enhanced Hallucination Detection in Neural Machine Translation through Simple Detector Aggregation",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2401.00751v1",
+    "title": "Machine Translation Testing via Syntactic Tree Pruning",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2305.13740v1",
+    "title": "TeCS: A Dataset and Benchmark for Tense Consistency of Machine Translation",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2412.18669v1",
+    "title": "Advancing Explainability in Neural Machine Translation: Analytical Metrics for Attention and Alignment Consistency",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2407.16470v3",
+    "title": "Machine Translation Hallucination Detection for Low and High Resource Languages using Large Language Models",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2410.02320v3",
+    "title": "Post-edits Are Preferences Too",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2402.11525v3",
+    "title": "Advancing Translation Preference Modeling with RLHF: A Step Towards Cost-Effective Solution",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2408.03119v1",
+    "title": "Evaluating the Translation Performance of Large Language Models Based on Euas-20",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2410.16509v1",
+    "title": "Learning from others' mistakes: Finetuning machine translation models with span-level error annotations",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2403.03014v1",
+    "title": "The Case for Evaluating Multimodal Translation Models on Text Datasets",
+    "grade": 1
+   }
+  ]
+ },
+ {
+  "id": "A2",
+  "type": "ambiguous",
+  "query": "ASR",
+  "intent": "ASR = automatic speech recognition. Papers working with speech input or spoken language.",
+  "why_hard": "A one-word query. ASR also means attack success rate in the adversarial papers (e.g. Chain of Attack). Phase 1 expands the abbreviation to full words, and 'automatic' and 'recognition' then match unrelated papers.",
+  "relevant": [
+   {
+    "arxiv_id": "2407.03809v1",
+    "title": "Finetuning End-to-End Models for Estonian Conversational Spoken Language Translation",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2412.16500v3",
+    "title": "Speech Retrieval-Augmented Generation without Automatic Speech Recognition",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2312.09781v4",
+    "title": "GSQA: An End-to-End Model for Generative Spoken Question Answering",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2301.02284v1",
+    "title": "Unsupervised Broadcast News Summarization; a comparative study on Maximal Marginal Relevance (MMR) and Latent Semantic Analysis (LSA)",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2406.15888v2",
+    "title": "Real-time Speech Summarization for Medical Conversations",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2408.14418v3",
+    "title": "MEDSAGE: Enhancing Robustness of Medical Dialogue Summarization to ASR Errors with LLM-generated Synthetic Dialogues",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2308.03293v1",
+    "title": "Dialogue Systems Can Generate Appropriate Responses without the Use of Question Marks? -- Investigation of the Effects of Question Marks on Dialogue Systems",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2308.15053v3",
+    "title": "Adapting Text-based Dialogue State Tracker for Spoken Dialogues",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2410.17799v2",
+    "title": "OmniFlatten: An End-to-end GPT Model for Seamless Voice Conversation",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2410.13385v1",
+    "title": "On the Use of Audio to Improve Dialogue Policies",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2411.13577v2",
+    "title": "WavChat: A Survey of Spoken Dialogue Models",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2306.00482v1",
+    "title": "Inspecting Spoken Language Understanding from Kids for Basic Math Learning at Home",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2309.11000v1",
+    "title": "Towards Joint Modeling of Dialogue Response and Speech Synthesis based on Large Language Model",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2302.10454v2",
+    "title": "KG-ECO: Knowledge Graph Enhanced Entity Correction for Query Rewriting",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2406.12707v1",
+    "title": "Talk With Human-like Agents: Empathetic Dialogue Through Perceptible Acoustic Reception and Reaction",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2405.19487v2",
+    "title": "A Full-duplex Speech Dialogue Scheme Based On Large Language Models",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2310.16609v1",
+    "title": "Back Transcription as a Method for Evaluating Robustness of Natural Language Understanding Models to Speech Recognition Errors",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2311.03510v1",
+    "title": "Spoken Dialogue System for Medical Prescription Acquisition on Smartphone: Development, Corpus and Evaluation",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2406.13476v3",
+    "title": "LLMs Are Zero-Shot Context-Aware Simultaneous Translators",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2308.11276v1",
+    "title": "Music Understanding LLaMA: Advancing Text-to-Music Generation with Question Answering and Captioning",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2406.07476v3",
+    "title": "VideoLLaMA 2: Advancing Spatial-Temporal Modeling and Audio Understanding in Video-LLMs",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2408.10516v1",
+    "title": "Data Augmentation Integrating Dialogue Flow and Style to Adapt Spoken Dialogue Systems to Low-Resource User Groups",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2303.07316v1",
+    "title": "FaceChat: An Emotion-Aware Face-to-face Dialogue Framework",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2410.16044v1",
+    "title": "Large Language Models Know What To Say But Not When To Speak",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2402.14863v1",
+    "title": "Evaluation of a semi-autonomous attentive listening system with takeover prompting",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2410.03147v1",
+    "title": "Analysis and Detection of Differences in Spoken User Behaviors between Autonomous and Wizard-of-Oz Systems",
+    "grade": 1
+   }
+  ]
+ },
+ {
+  "id": "A3",
+  "type": "ambiguous",
+  "query": "SA",
+  "intent": "SA = sentiment analysis. Papers on sentiment, opinion or emotion.",
+  "why_hard": "SA also means Standard Arabic, self-attention and slot accuracy in this corpus. Phase 1 has no expansion for it. The corpus has only 14 sentiment analysis papers, so the set is filled up with opinion summarization and emotion papers marked partially relevant.",
+  "relevant": [
+   {
+    "arxiv_id": "2306.07152v1",
+    "title": "Measuring Sentiment Bias in Machine Translation",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2406.08068v2",
+    "title": "Large Language Models Meet Text-Centric Multimodal Sentiment Analysis: A Survey",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2403.08217v1",
+    "title": "Research on the Application of Deep Learning-based BERT Model in Sentiment Analysis",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2309.16234v1",
+    "title": "Analyzing Political Figures in Real-Time: Leveraging YouTube Metadata for Sentiment Analysis",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2309.01339v1",
+    "title": "UniSA: Unified Generative Framework for Sentiment Analysis",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2302.04359v1",
+    "title": "Sentiment analysis and opinion mining on educational data: A survey",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2309.02045v2",
+    "title": "Enhance Multi-domain Sentiment Analysis of Review Texts through Prompting Strategies",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2306.14096v5",
+    "title": "Chinese Fine-Grained Financial Sentiment Analysis with Large Language Models",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2311.01757v1",
+    "title": "Indo LEGO-ABSA: A Multitask Generative Aspect Based Sentiment Analysis for Indonesian Language",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2305.01710v4",
+    "title": "From Stars to Insights: Exploration and Implementation of Unified Sentiment Analysis with Distant Supervision",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2310.00734v1",
+    "title": "Robust Sentiment Analysis for Low Resource languages Using Data Augmentation Approaches: A Case Study in Marathi",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2405.09770v1",
+    "title": "Optimization Techniques for Sentiment Analysis Based on LLM (GPT-3)",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2409.09989v1",
+    "title": "Comprehensive Study on Sentiment Analysis: From Rule-based to modern LLM based system",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2401.14360v2",
+    "title": "A Comparative Analysis of Noise Reduction Methods in Sentiment Analysis on Noisy Bangla Texts",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2410.16589v2",
+    "title": "Dynamic Adaptive Rank Space Exploration for Efficient Sentiment Analysis with Large Language Models",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2310.18122v2",
+    "title": "OpinSummEval: Revisiting Automated Evaluation for Opinion Summarization",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2301.11682v1",
+    "title": "Towards Personalized Review Summarization by Modeling Historical Reviews from Customer and Product Separately",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2310.13340v1",
+    "title": "Large-Scale and Multi-Perspective Opinion Summarization with Diverse Review Subsets",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2404.11447v1",
+    "title": "Research on emotionally intelligent dialogue generation based on automatic dialogue system",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2306.01579v1",
+    "title": "EmoUS: Simulating User Emotions in Task-Oriented Dialogues",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2303.07316v1",
+    "title": "FaceChat: An Emotion-Aware Face-to-face Dialogue Framework",
+    "grade": 1
+   }
+  ]
+ },
+ {
+  "id": "A4",
+  "type": "ambiguous",
+  "query": "CLS",
+  "intent": "CLS = cross-lingual summarization. Papers summarizing across or in several languages.",
+  "why_hard": "CLS is also the [CLS] token of BERT, which appears in the method section of many unrelated papers. Lexical matching cannot tell the two apart.",
+  "relevant": [
+   {
+    "arxiv_id": "2306.04334v1",
+    "title": "Echoes from Alexandria: A Large Resource for Multilingual Book Summarization",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2410.20021v2",
+    "title": "Think Carefully and Check Again! Meta-Generation Unlocking LLMs for Low-Resource Cross-Lingual Summarization",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2312.14542v1",
+    "title": "Automatic Data Retrieval for Cross Lingual Summarization",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2302.06560v1",
+    "title": "Large Scale Multi-Lingual Multi-Modal Summarization Dataset",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2305.08828v2",
+    "title": "PMIndiaSum: Multilingual and Cross-lingual Headline Summarization for Languages in India",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2305.09220v1",
+    "title": "Towards Unifying Multi-Lingual and Cross-Lingual Summarization",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2410.09773v1",
+    "title": "A Mixed-Language Multi-Document News Summarization Dataset and a Graphs-Based Extract-Generate Model",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2310.18600v1",
+    "title": "MILDSum: A Novel Benchmark Dataset for Multilingual Summarization of Indian Legal Case Judgments",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2301.02284v1",
+    "title": "Unsupervised Broadcast News Summarization; a comparative study on Maximal Marginal Relevance (MMR) and Latent Semantic Analysis (LSA)",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2305.05280v2",
+    "title": "VCSUM: A Versatile Chinese Meeting Summarization Dataset",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2312.04843v1",
+    "title": "FREDSum: A Dialogue Summarization Corpus for French Political Debates",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2404.03555v2",
+    "title": "From News to Summaries: Building a Hungarian Corpus for Extractive and Abstractive Summarization",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2408.01744v1",
+    "title": "Summarization of Investment Reports Using Pre-trained Model",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2306.11518v2",
+    "title": "One model to rule them all: ranking Slovene summarizers",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2307.07392v1",
+    "title": "Rank Your Summaries: Enhancing Bengali Text Summarization via Ranking-based Approach",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2406.15809v5",
+    "title": "LaMSUM: Amplifying Voices Against Harassment through LLM Guided Extractive Summarization of User Incident Reports",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2301.07095v1",
+    "title": "On the State of German (Abstractive) Text Summarization",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2403.04454v1",
+    "title": "Low-Resource Court Judgment Summarization for Common Law Systems",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2311.15525v1",
+    "title": "Overview of the VLSP 2022 -- Abmusu Shared Task: A Data Challenge for Vietnamese Abstractive Multi-document Summarization",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2410.07495v2",
+    "title": "PublicHearingBR: A Brazilian Portuguese Dataset of Public Hearing Transcripts for Summarization of Long Documents",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2409.12134v1",
+    "title": "BERT-VBD: Vietnamese Multi-Document Summarization Framework",
+    "grade": 1
+   }
+  ]
+ },
+ {
+  "id": "A5",
+  "type": "ambiguous",
+  "query": "DA for low data",
+  "intent": "DA = data augmentation. Papers that create or synthesize training data.",
+  "why_hard": "DA also means dialogue act and double attention in this corpus, and it matches the Portuguese word 'da'. 'low' and 'data' occur in nearly every paper.",
+  "relevant": [
+   {
+    "arxiv_id": "2306.07414v1",
+    "title": "Textual Augmentation Techniques Applied to Low Resource Machine Translation: Case of Swahili",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2301.08008v1",
+    "title": "Improving Machine Translation with Phrase Pair Injection and Corpus Filtering",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2307.12835v1",
+    "title": "Joint Dropout: Improving Generalizability in Low-Resource Neural Machine Translation through Phrase Pair Variables",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2410.10063v1",
+    "title": "Ukrainian-to-English folktale corpus: Parallel corpus creation and augmentation for machine translation in low-resource languages",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2405.05478v1",
+    "title": "Using Machine Translation to Augment Multilingual Classification",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2407.08819v1",
+    "title": "Rule-Based, Neural and LLM Back-Translation: Comparative Insights from a Variant of Ladin",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2406.02517v2",
+    "title": "Deterministic Reversible Data Augmentation for Neural Machine Translation",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2405.09335v1",
+    "title": "Prompting-based Synthetic Data Generation for Few-Shot Question Answering",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2405.09939v2",
+    "title": "SciQAG: A Framework for Auto-Generated Science Question Answering Dataset with Fine-grained Evaluation",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2305.13691v2",
+    "title": "Few-Shot Data Synthesis for Open Domain Multi-Hop Question Answering",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2309.05500v1",
+    "title": "NeCo@ALQAC 2023: Legal Domain Knowledge Acquisition for Low-Resource Languages through Data Enrichment",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2408.14418v3",
+    "title": "MEDSAGE: Enhancing Robustness of Medical Dialogue Summarization to ASR Errors with LLM-generated Synthetic Dialogues",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2408.10516v1",
+    "title": "Data Augmentation Integrating Dialogue Flow and Style to Adapt Spoken Dialogue Systems to Low-Resource User Groups",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2305.16106v1",
+    "title": "Multijugate Dual Learning for Low-Resource Task-Oriented Dialogue System",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2412.07515v1",
+    "title": "CoPrUS: Consistency Preserving Utterance Synthesis towards more realistic benchmark dialogues",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2305.00450v3",
+    "title": "SMILE: Single-turn to Multi-turn Inclusive Language Expansion via ChatGPT for Mental Health Support",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2310.00734v1",
+    "title": "Robust Sentiment Analysis for Low Resource languages Using Data Augmentation Approaches: A Case Study in Marathi",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2409.14842v3",
+    "title": "HW-TSC's Submission to the CCMT 2024 Machine Translation Tasks",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2406.01441v2",
+    "title": "LexMatcher: Dictionary-centric Data Collection for LLM-based Machine Translation",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2302.09611v1",
+    "title": "Exploring the Potential of Machine Translation for Generating Named Entity Datasets: A Case Study between Persian and English",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2307.11457v1",
+    "title": "Incorporating Human Translator Style into English-Turkish Literary Machine Translation",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2310.09946v1",
+    "title": "UvA-MT's Participation in the WMT23 General Translation Shared Task",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2305.12737v1",
+    "title": "The Best of Both Worlds: Combining Human and Machine Translations for Multilingual Semantic Parsing with Active Learning",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2404.19254v1",
+    "title": "Suvach -- Generated Hindi QA benchmark",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2307.16795v1",
+    "title": "Structural Transfer Learning in NL-to-Bash Semantic Parsers",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2411.06402v1",
+    "title": "Fineweb-Edu-Ar: Machine-translated Corpus to Support Arabic Small Language Models",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2405.14277v2",
+    "title": "Improving Language Models Trained on Translated Data with Continual Pre-Training and Dictionary Learning Analysis",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2311.16338v1",
+    "title": "Releasing the CRaQAn (Coreference Resolution in Question-Answering): An open-source dataset and dataset creation methodology using instruction-following models",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2308.10959v2",
+    "title": "DocPrompt: Large-scale continue pretrain for zero-shot and few-shot document question answering",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2410.17952v2",
+    "title": "SimRAG: Self-Improving Retrieval-Augmented Generation for Adapting Large Language Models to Specialized Domains",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2402.17333v1",
+    "title": "Unsupervised multiple choices question answering via universal corpus",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2305.02235v1",
+    "title": "AttenWalker: Unsupervised Long-Document Question Answering via Attention-based Graph Walking",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2403.04073v1",
+    "title": "Semi-Supervised Dialogue Abstractive Summarization via High-Quality Pseudolabel Selection",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2406.14709v1",
+    "title": "Factual Dialogue Summarization via Learning from Large Language Models",
+    "grade": 1
+   }
+  ]
+ },
+ {
+  "id": "T1",
+  "type": "noisy",
+  "query": "complx multi hop resoning over questoins",
+  "intent": "Papers on questions that need several reasoning steps (multi-hop, temporal, commonsense).",
+  "why_hard": "Three misspelled words, including the two that matter most (reasoning, questions). Only 'multi', 'hop' and 'over' survive without correction.",
+  "relevant": [
+   {
+    "arxiv_id": "2305.14211v1",
+    "title": "Towards Graph-hop Retrieval and Reasoning in Complex Question Answering over Textual Database",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2410.23511v2",
+    "title": "Dynamic Strategy Planning for Efficient Question Answering with Large Language Models",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2305.13691v2",
+    "title": "Few-Shot Data Synthesis for Open Domain Multi-Hop Question Answering",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2408.04259v2",
+    "title": "EfficientRAG: Efficient Retriever for Multi-Hop Question Answering",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2401.03901v1",
+    "title": "STAIR: Spatial-Temporal Reasoning with Auditable Intermediate Results for Video Question Answering",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2412.05821v2",
+    "title": "An Entailment Tree Generation Approach for Multimodal Multi-Hop Question Answering with Mixture-of-Experts and Iterative Feedback Mechanism",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2409.19753v4",
+    "title": "CoTKR: Chain-of-Thought Enhanced Knowledge Rewriting for Complex Knowledge Graph Question Answering",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2305.05936v1",
+    "title": "Multi-hop Commonsense Knowledge Injection Framework for Zero-Shot Commonsense Question Answering",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2402.11542v2",
+    "title": "Question Answering Over Spatio-Temporal Knowledge Graph",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2305.14221v3",
+    "title": "Question Answering as Programming for Solving Time-Sensitive Questions",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2305.15014v2",
+    "title": "Unlocking Temporal Question Answering for Large Language Models with Tailor-Made Reasoning Logic",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2311.09821v2",
+    "title": "Towards Robust Temporal Reasoning of Large Language Models via a Multi-Hop QA Dataset and Pseudo-Instruction Tuning",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2311.14087v1",
+    "title": "Question Answering in Natural Language: the Special Case of Temporal Expressions",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2501.05464v2",
+    "title": "LLM-MedQA: Enhancing Medical Question Answering through Case Studies in Large Language Models",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2410.14179v2",
+    "title": "MultiChartQA: Benchmarking Vision-Language Models on Multi-Chart Problems",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2402.10812v1",
+    "title": "Exploring Hybrid Question Answering via Program-based Prompting",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2305.07565v1",
+    "title": "A Memory Model for Question Answering from Streaming Data Supported by Rehearsal and Anticipation of Coreference Information",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2401.14640v2",
+    "title": "Can LLMs Evaluate Complex Attribution in QA? Automatic Benchmarking using Knowledge Graphs",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2401.01711v1",
+    "title": "Evaluating Large Language Models in Semantic Parsing for Conversational Question Answering over Knowledge Graphs",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2305.15932v5",
+    "title": "BUCA: A Binary Classification Approach to Unsupervised Commonsense Question Answering",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2305.18742v1",
+    "title": "Graph Reasoning for Question Answering with Triplet Retrieval",
+    "grade": 1
+   }
+  ]
+ },
+ {
+  "id": "T2",
+  "type": "noisy",
+  "query": "mental helth and emotinal suport chatbto",
+  "intent": "Dialogue systems for counselling, mental health and emotional support.",
+  "why_hard": "Four of six words are misspelled. The spell checker can turn a typo into the wrong word, and 'chatbot' is itself missing from many dictionaries.",
+  "relevant": [
+   {
+    "arxiv_id": "2402.19052v1",
+    "title": "Exploring the Efficacy of Large Language Models in Summarizing Mental Health Counseling Sessions: A Benchmark Study",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2312.04262v2",
+    "title": "PsyChat: A Client-Centric Dialogue System for Mental Health Support",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2404.11447v1",
+    "title": "Research on emotionally intelligent dialogue generation based on automatic dialogue system",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2301.09412v1",
+    "title": "Deep Learning Mental Health Dialogue System",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2402.12738v1",
+    "title": "Can Large Language Models be Used to Provide Psychological Counselling? An Analysis of GPT-4-Generated Responses Using Role-play Dialogues",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2411.00604v1",
+    "title": "ConvCounsel: A Conversational Dataset for Student Counseling",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2406.12707v1",
+    "title": "Talk With Human-like Agents: Empathetic Dialogue Through Perceptible Acoustic Reception and Reaction",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2310.08017v1",
+    "title": "Harnessing Large Language Models' Empathetic Response Generation Capabilities for Online Mental Health Counselling Support",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2305.08200v1",
+    "title": "A Cognitive Stimulation Dialogue System with Multi-source Knowledge Fusion for Elders with Cognitive Impairment",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2403.15737v1",
+    "title": "Few-shot Dialogue Strategy Learning for Motivational Interviewing via Inductive Reasoning",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2406.10960v1",
+    "title": "ESCoT: Towards Interpretable Emotional Support Dialogue Systems",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2305.00450v3",
+    "title": "SMILE: Single-turn to Multi-turn Inclusive Language Expansion via ChatGPT for Mental Health Support",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2307.07544v1",
+    "title": "A Dialogue System for Assessing Activities of Daily Living: Improving Consistency with Grounded Knowledge",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2306.01579v1",
+    "title": "EmoUS: Simulating User Emotions in Task-Oriented Dialogues",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2404.08888v1",
+    "title": "Towards Enhancing Health Coaching Dialogue in Low-Resource Settings",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2303.07316v1",
+    "title": "FaceChat: An Emotion-Aware Face-to-face Dialogue Framework",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2402.11569v1",
+    "title": "Developing Autonomous Robot-Mediated Behavior Coaching Sessions with Haru",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2402.14863v1",
+    "title": "Evaluation of a semi-autonomous attentive listening system with takeover prompting",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2405.10630v1",
+    "title": "Medical Dialogue: A Survey of Categories, Methods, Evaluation and Challenges",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2305.15908v1",
+    "title": "Response Generation in Longitudinal Dialogues: Which Knowledge Representation Helps?",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2402.05547v2",
+    "title": "Benchmarking Large Language Models on Communicative Medical Coaching: a Novel System and Dataset",
+    "grade": 1
+   }
+  ]
+ },
+ {
+  "id": "T3",
+  "type": "noisy",
+  "query": "lagre langauge modles for transaltion promting",
+  "intent": "Papers using large language models (prompted or tuned) for translation.",
+  "why_hard": "Every content word is misspelled. 'langauge' even occurs as a typo inside the corpus, so the Phase 1 spell checker considers it a valid word and leaves it.",
+  "relevant": [
+   {
+    "arxiv_id": "2401.08429v1",
+    "title": "Machine Translation with Large Language Models: Prompt Engineering for Persian, English, and Russian Directions",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2408.16440v2",
+    "title": "Instruction-tuned Large Language Models for Machine Translation in the Medical Domain",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2406.01441v2",
+    "title": "LexMatcher: Dictionary-centric Data Collection for LLM-based Machine Translation",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2405.02933v2",
+    "title": "Relay Decoding: Concatenating Large Language Models for Machine Translation",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2409.13747v1",
+    "title": "Machine Translation with Large Language Models: Decoder Only vs. Encoder-Decoder",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2404.13813v1",
+    "title": "From LLM to NMT: Advancing Low-Resource Machine Translation with Claude",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2407.08978v1",
+    "title": "Towards Chapter-to-Chapter Context-Aware Literary Translation via Large Language Models",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2410.15263v1",
+    "title": "Back to School: Translation Using Grammar Books",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2407.16470v3",
+    "title": "Machine Translation Hallucination Detection for Low and High Resource Languages using Large Language Models",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2305.13085v2",
+    "title": "Decomposed Prompting for Machine Translation Between Related Languages using Large Language Models",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2410.14057v1",
+    "title": "Towards Cross-Cultural Machine Translation with Retrieval-Augmented Generation from Multilingual Knowledge Graphs",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2405.20089v2",
+    "title": "The Fine-Tuning Paradox: Boosting Translation Quality Without Sacrificing LLM Abilities",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2405.08997v2",
+    "title": "LLM-Assisted Rule Based Machine Translation for Low/No-Resource Languages",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2309.11668v2",
+    "title": "Towards Effective Disambiguation for Machine Translation with Large Language Models",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2406.13476v3",
+    "title": "LLMs Are Zero-Shot Context-Aware Simultaneous Translators",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2408.03119v1",
+    "title": "Evaluating the Translation Performance of Large Language Models Based on Euas-20",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2401.06568v2",
+    "title": "Lost in the Source Language: How Large Language Models Evaluate the Quality of Machine Translation",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2312.13179v1",
+    "title": "Contextual Code Switching for Machine Translation using Language Models",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2407.18786v1",
+    "title": "The power of Prompts: Evaluating and Mitigating Gender Bias in MT with LLMs",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2401.10016v1",
+    "title": "Gender Bias in Machine Translation and The Era of Large Language Models",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2412.01340v3",
+    "title": "A 2-step Framework for Automated Literary Translation Evaluation: Its Promises and Pitfalls",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2409.02712v1",
+    "title": "A Data Selection Approach for Enhancing Low Resource Machine Translation Using Cross-Lingual Sentence Representations",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2303.16104v1",
+    "title": "Hallucinations in Large Multilingual Translation Models",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2410.02320v3",
+    "title": "Post-edits Are Preferences Too",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2402.13917v2",
+    "title": "Could We Have Had Better Multilingual LLMs If English Was Not the Central Language?",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2402.11525v3",
+    "title": "Advancing Translation Preference Modeling with RLHF: A Step Towards Cost-Effective Solution",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2305.11778v1",
+    "title": "Cross-Lingual Supervision improves Large Language Models Pre-training",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2407.08819v1",
+    "title": "Rule-Based, Neural and LLM Back-Translation: Comparative Insights from a Variant of Ladin",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2410.17728v2",
+    "title": "Dialectal and Low-Resource Machine Translation for Aromanian",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2311.11552v1",
+    "title": "Exploring Prompting Large Language Models as Explainable Metrics",
+    "grade": 1
+   }
+  ]
+ },
+ {
+  "id": "T4",
+  "type": "noisy",
+  "query": "evalutaion of chatbot respones qualty",
+  "intent": "Papers on evaluating dialogue systems and the quality of their responses.",
+  "why_hard": "Three misspelled words, and every dialogue paper has an evaluation section, so even the corrected query is vague.",
+  "relevant": [
+   {
+    "arxiv_id": "2412.15557v4",
+    "title": "MORTAR: Multi-turn Metamorphic Testing for LLM-based Dialogue Systems",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2312.13871v2",
+    "title": "Evaluating Task-oriented Dialogue Systems: A Systematic Review of Measures, Constructs and their Operationalisations",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2309.07998v1",
+    "title": "Exploring the Impact of Human Evaluator Group on Chat-Oriented Dialogue Evaluation",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2311.01677v2",
+    "title": "DialogBench: Evaluating LLMs as Human-like Dialogue Systems",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2306.12794v3",
+    "title": "Overview of Robust and Multilingual Automatic Evaluation Metrics for Open-Domain Dialogue Systems at DSTC 11 Track 4",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2401.02256v1",
+    "title": "Rethinking Response Evaluation from Interlocutor's Eye for Open-Domain Dialogue Systems",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2305.07797v2",
+    "title": "ACCENT: An Automatic Event Commonsense Evaluation Metric for Open-Domain Dialogue Systems",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2404.01015v2",
+    "title": "PairEval: Open-domain Dialogue Evaluation with Pairwise Comparison",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2406.11228v1",
+    "title": "ComperDial: Commonsense Persona-grounded Dialogue Dataset and Benchmark",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2309.13702v2",
+    "title": "Skill Check: Some Considerations on the Evaluation of Gamemastering Models for Role-playing Games",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2408.13545v2",
+    "title": "IQA-EVAL: Automatic Evaluation of Human-Model Interactive Question Answering",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2311.16789v2",
+    "title": "A Survey of the Evolution of Language Model-Based Dialogue Systems: Data, Task and Models",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2308.03293v1",
+    "title": "Dialogue Systems Can Generate Appropriate Responses without the Use of Question Marks? -- Investigation of the Effects of Question Marks on Dialogue Systems",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2402.18013v2",
+    "title": "A Survey on Recent Advances in LLM-Based Multi-turn Dialogue Systems",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2308.08147v1",
+    "title": "MDDial: A Multi-turn Differential Diagnosis Dialogue Dataset with Reliability Evaluation",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2402.12738v1",
+    "title": "Can Large Language Models be Used to Provide Psychological Counselling? An Analysis of GPT-4-Generated Responses Using Role-play Dialogues",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2304.12026v1",
+    "title": "SocialDial: A Benchmark for Socially-Aware Dialogue Systems",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2305.12594v1",
+    "title": "Modeling User Satisfaction Dynamics in Dialogue via Hawkes Process",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2305.13626v2",
+    "title": "Prompting and Evaluating Large Language Models for Proactive Dialogues: Clarification, Target-guided, and Non-collaboration",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2402.14863v1",
+    "title": "Evaluation of a semi-autonomous attentive listening system with takeover prompting",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2303.04953v1",
+    "title": "Let's Get Personal: Personal Questions Improve SocialBot Performance in the Alexa Prize",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2412.04905v4",
+    "title": "DEMO: Reframing Dialogue Interaction with Fine-grained Element Modeling",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2410.03147v1",
+    "title": "Analysis and Detection of Differences in Spoken User Behaviors between Autonomous and Wizard-of-Oz Systems",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2310.05280v5",
+    "title": "Are Personalized Stochastic Parrots More Dangerous? Evaluating Persona Biases in Dialogue Systems",
+    "grade": 1
+   }
+  ]
+ },
+ {
+  "id": "T5",
+  "type": "noisy",
+  "query": "contolable aspct based sumarization",
+  "intent": "Controllable, aspect-based or query-focused summarization.",
+  "why_hard": "Three of four words are misspelled and the only correct one, 'based', is useless. Papers use several names for the same idea: aspect-based, query-focused, attribute-controlled, instruction-controlled.",
+  "relevant": [
+   {
+    "arxiv_id": "2310.10981v3",
+    "title": "Instructive Dialogue Summarization with Query Aggregations",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2403.05303v1",
+    "title": "ACLSum: A New Dataset for Aspect-based Summarization of Scientific Publications",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2312.04440v1",
+    "title": "OpenAsp: A Benchmark for Multi-document Open Aspect-based Summarization",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2305.13086v1",
+    "title": "LMGQS: A Large-scale Dataset for Query-focused Summarization",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2308.03117v1",
+    "title": "PromptSum: Parameter-Efficient Controllable Abstractive Summarization",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2402.06973v1",
+    "title": "Event-Keyed Summarization",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2408.02584v1",
+    "title": "Leveraging the Power of LLMs: A Fine-Tuning Approach for High-Quality Aspect-Based Summarization",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2404.00594v1",
+    "title": "LexAbSumm: Aspect-based Summarization of Legal Decisions",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2411.01213v1",
+    "title": "One Arrow, Many Targets: Probing LLMs for Multi-Attribute Controllable Text Summarization",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2311.09184v2",
+    "title": "Benchmarking Generation and Evaluation Capabilities of Large Language Models for Instruction Controllable Summarization",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2405.05109v2",
+    "title": "QFMTS: Generating Query-Focused Summaries over Multi-Table Inputs",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2402.09008v1",
+    "title": "Multi-Query Focused Disaster Summarization via Instruction-Based Prompting",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2311.09212v3",
+    "title": "Controllable Text Summarization: Unraveling Challenges, Approaches, and Prospects -- A Survey",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2402.10554v2",
+    "title": "Disordered-DABS: A Benchmark for Dynamic Aspect-Based Summarization in Disordered Texts",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2311.04292v1",
+    "title": "Aspect-based Meeting Transcript Summarization: A Two-Stage Approach with Weak Supervision on Sentence Classification",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2406.03479v2",
+    "title": "MODABS: Multi-Objective Learning for Dynamic Aspect-Based Summarization",
+    "grade": 2
+   },
+   {
+    "arxiv_id": "2311.09741v2",
+    "title": "P^3SUM: Preserving Author's Perspective in News Summarization with Diffusion Language Models",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2312.08282v2",
+    "title": "Prompting LLMs with content plans to enhance the summarization of scientific articles",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2402.06907v1",
+    "title": "Investigating Consistency in Query-Based Meeting Summarization: A Comparative Study of Different Embedding Methods",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2308.11351v2",
+    "title": "MMAPS: End-to-End Multi-Grained Multi-Modal Attribute-Aware Product Summarization",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2301.11682v1",
+    "title": "Towards Personalized Review Summarization by Modeling Historical Reviews from Customer and Product Separately",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2306.03067v1",
+    "title": "Interactive Editing for Text Summarization",
+    "grade": 1
+   },
+   {
+    "arxiv_id": "2407.04125v2",
+    "title": "Query-Guided Self-Supervised Summarization of Nursing Notes",
+    "grade": 1
+   }
+  ]
+ }
+]

@@ -1,0 +1,123 @@
+{
+  "n_docs": 454,
+  "n_queries": 20,
+  "tests": {
+    "P@10": {
+      "difference": 0.1,
+      "p_value": 0.0074496275186240685,
+      "helped": 10,
+      "hurt": 1
+    },
+    "Recall@10": {
+      "difference": 0.03849573474499063,
+      "p_value": 0.001799910004499775,
+      "helped": 10,
+      "hurt": 1
+    },
+    "Recall@50": {
+      "difference": 0.058861633425417684,
+      "p_value": 0.014199290035498226,
+      "helped": 13,
+      "hurt": 5
+    },
+    "MAP": {
+      "difference": 0.08972207383634664,
+      "p_value": 4.999750012499375e-05,
+      "helped": 19,
+      "hurt": 1
+    },
+    "nDCG@10": {
+      "difference": 0.10898948491119793,
+      "p_value": 0.0005499725013749313,
+      "helped": 16,
+      "hurt": 4
+    }
+  },
+  "learned_vs_average": {
+    "P@10": {
+      "difference": 0.00500000000000001,
+      "p_value": 1.0
+    },
+    "Recall@10": {
+      "difference": 0.0027889924085576267,
+      "p_value": 0.8453077346132694
+    },
+    "Recall@50": {
+      "difference": 0.022393008864341212,
+      "p_value": 0.18364081795910203
+    },
+    "MAP": {
+      "difference": 0.012095280881410053,
+      "p_value": 0.37163141842907854
+    },
+    "nDCG@10": {
+      "difference": -0.001981738465251991,
+      "p_value": 0.8897555122243888
+    }
+  },
+  "strict_map": {
+    "phase1": 0.5042058595966143,
+    "learned": 0.619005612801929
+  },
+  "ablation": {
+    "all 11 features": 0.5880520038047105,
+    "without bm25_full": 0.5880003634629563,
+    "without dense_full": 0.5800426447032303,
+    "without bm25_field": 0.5888703287761903,
+    "without dense_title": 0.5784968436591201,
+    "without char_ngram": 0.563969106910956,
+    "without title_overlap": 0.5877532969830016,
+    "without abstract_overlap": 0.5876318654579669,
+    "without body_overlap": 0.5883817695806833,
+    "without bigram_match": 0.5878675293056157,
+    "without length_ratio": 0.5879783109306846,
+    "without doc_length": 0.5885955778025517
+  },
+  "with_removed_features": {
+    "logistic": 0.5750798565742218,
+    "boosting": 0.574321045876507,
+    "pairwise": 0.5875006305086883
+  },
+  "in_sample_map": 0.5956790192940238,
+  "weights": {
+    "bm25_full": 0.037,
+    "dense_full": 0.481,
+    "bm25_field": -0.202,
+    "dense_title": 0.709,
+    "char_ngram": 0.806,
+    "title_overlap": 0.073,
+    "abstract_overlap": 0.081,
+    "body_overlap": 0.05,
+    "bigram_match": 0.21,
+    "length_ratio": -0.061,
+    "doc_length": -0.04
+  },
+  "mmr": {
+    "similarity_before": 0.29315899019535985,
+    "similarity_after": 0.2785794190275164,
+    "ndcg_before": 0.7400729133103403,
+    "ndcg_after": 0.7326565328559316
+  },
+  "cleaned_queries": {
+    "K1": "low resource machine translation",
+    "K2": "biomedical clinical text",
+    "K3": "knowledge graph question answering",
+    "K4": "dialogue meeting summarization",
+    "K5": "multimodal vision language models",
+    "N1": "how can we measure whether an automatically generated summary is good",
+    "N2": "which question answering resources exist for languages other than english",
+    "N3": "how do i build a chatbot that helps users complete tasks such as booking a hotel",
+    "N4": "can looking up external documents help a language model give better answers",
+    "N5": "how can we stop models from making up facts that are not in the source",
+    "A1": "mt machine translation metrics",
+    "A2": "asr automatic speech recognition",
+    "A3": "sa",
+    "A4": "cls",
+    "A5": "da for low data",
+    "T1": "complex multi hop reasoning over questions",
+    "T2": "mental health and emotional support chatty",
+    "T3": "large langauge models for translation promoting",
+    "T4": "evaluation of chatbot response quality",
+    "T5": "consolable aspect based summarization"
+  }
+}

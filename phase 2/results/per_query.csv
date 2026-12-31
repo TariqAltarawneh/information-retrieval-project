@@ -1,0 +1,161 @@
+system,id,type,query,P@10,Recall@10,Recall@50,MAP,nDCG@10
+BM25 only,K1,keyword,low resource machine translation,0.8,0.2424,0.7879,0.7046,0.8117
+BM25 only,K2,keyword,biomedical clinical text,1.0,0.2381,0.7143,0.7403,0.9266
+BM25 only,K3,keyword,knowledge graph question answering,0.8,0.4,0.85,0.7617,0.8179
+BM25 only,K4,keyword,dialogue meeting summarization,0.8,0.2759,0.6207,0.5281,0.8669
+BM25 only,K5,keyword,multimodal vision language models,0.9,0.2812,0.875,0.7696,0.7276
+BM25 only,N1,natural language,How can we measure whether an automatically generated summary is good?,0.5,0.1852,0.4074,0.2848,0.496
+BM25 only,N2,natural language,Which question answering resources exist for languages other than English?,0.8,0.3636,0.6364,0.5784,0.858
+BM25 only,N3,natural language,How do I build a chatbot that helps users complete tasks such as booking a hotel?,1.0,0.2778,0.6667,0.625,0.8777
+BM25 only,N4,natural language,Can looking up external documents help a language model give better answers?,0.2,0.0667,0.1667,0.1144,0.2337
+BM25 only,N5,natural language,How can we stop models from making up facts that are not in the source?,0.2,0.087,0.2609,0.108,0.0561
+BM25 only,A1,ambiguous,MT metrics,0.4,0.1905,0.7143,0.3898,0.4986
+BM25 only,A2,ambiguous,ASR,1.0,0.3846,0.7692,0.7319,0.9537
+BM25 only,A3,ambiguous,SA,0.2,0.0952,0.2381,0.1,0.2489
+BM25 only,A4,ambiguous,CLS,0.2,0.0952,0.1429,0.1051,0.3268
+BM25 only,A5,ambiguous,DA for low data,0.3,0.0882,0.2647,0.2334,0.4374
+BM25 only,T1,noisy,complx multi hop resoning over questoins,0.7,0.3333,0.7143,0.5854,0.7132
+BM25 only,T2,noisy,mental helth and emotinal suport chatbto,0.8,0.381,0.8095,0.6813,0.8134
+BM25 only,T3,noisy,lagre langauge modles for transaltion promting,0.4,0.1333,0.5,0.3007,0.108
+BM25 only,T4,noisy,evalutaion of chatbot respones qualty,0.4,0.1667,0.5,0.2861,0.4847
+BM25 only,T5,noisy,contolable aspct based sumarization,0.7,0.3043,0.6087,0.4884,0.7936
+Dense only,K1,keyword,low resource machine translation,0.7,0.2121,0.697,0.5187,0.693
+Dense only,K2,keyword,biomedical clinical text,1.0,0.2381,0.7381,0.8085,0.9432
+Dense only,K3,keyword,knowledge graph question answering,0.7,0.35,0.75,0.5431,0.548
+Dense only,K4,keyword,dialogue meeting summarization,0.9,0.3103,0.7931,0.6976,0.9052
+Dense only,K5,keyword,multimodal vision language models,1.0,0.3125,0.9062,0.8507,1.0
+Dense only,N1,natural language,How can we measure whether an automatically generated summary is good?,0.5,0.1852,0.6667,0.3851,0.3858
+Dense only,N2,natural language,Which question answering resources exist for languages other than English?,0.7,0.3182,0.6364,0.4997,0.7753
+Dense only,N3,natural language,How do I build a chatbot that helps users complete tasks such as booking a hotel?,1.0,0.2778,0.6944,0.7133,0.9576
+Dense only,N4,natural language,Can looking up external documents help a language model give better answers?,0.7,0.2333,0.4667,0.403,0.6706
+Dense only,N5,natural language,How can we stop models from making up facts that are not in the source?,0.1,0.0435,0.3478,0.1366,0.0694
+Dense only,A1,ambiguous,MT metrics,0.4,0.1905,0.619,0.341,0.4021
+Dense only,A2,ambiguous,ASR,1.0,0.3846,0.8462,0.8168,0.9537
+Dense only,A3,ambiguous,SA,0.3,0.1429,0.381,0.147,0.2903
+Dense only,A4,ambiguous,CLS,0.2,0.0952,0.2381,0.1217,0.3213
+Dense only,A5,ambiguous,DA for low data,0.6,0.1765,0.3824,0.2644,0.5213
+Dense only,T1,noisy,complx multi hop resoning over questoins,0.8,0.381,0.9048,0.6727,0.6185
+Dense only,T2,noisy,mental helth and emotinal suport chatbto,1.0,0.4762,0.9048,0.7899,0.9558
+Dense only,T3,noisy,lagre langauge modles for transaltion promting,0.5,0.1667,0.4667,0.3209,0.427
+Dense only,T4,noisy,evalutaion of chatbot respones qualty,0.4,0.1667,0.5417,0.3349,0.4369
+Dense only,T5,noisy,contolable aspct based sumarization,0.9,0.3913,0.5652,0.5011,0.8628
+Phase 1 weighted,K1,keyword,low resource machine translation,0.6,0.1818,0.6667,0.5624,0.639
+Phase 1 weighted,K2,keyword,biomedical clinical text,1.0,0.2381,0.7619,0.7907,0.9266
+Phase 1 weighted,K3,keyword,knowledge graph question answering,0.7,0.35,0.85,0.595,0.5653
+Phase 1 weighted,K4,keyword,dialogue meeting summarization,1.0,0.3448,0.6897,0.6549,1.0
+Phase 1 weighted,K5,keyword,multimodal vision language models,0.9,0.2812,0.9062,0.836,0.8882
+Phase 1 weighted,N1,natural language,How can we measure whether an automatically generated summary is good?,0.5,0.1852,0.6667,0.3893,0.4208
+Phase 1 weighted,N2,natural language,Which question answering resources exist for languages other than English?,0.7,0.3182,0.8182,0.5837,0.7624
+Phase 1 weighted,N3,natural language,How do I build a chatbot that helps users complete tasks such as booking a hotel?,1.0,0.2778,0.6944,0.6875,0.9036
+Phase 1 weighted,N4,natural language,Can looking up external documents help a language model give better answers?,0.3,0.1,0.4,0.2637,0.3448
+Phase 1 weighted,N5,natural language,How can we stop models from making up facts that are not in the source?,0.1,0.0435,0.3043,0.1311,0.0245
+Phase 1 weighted,A1,ambiguous,MT metrics,0.5,0.2381,0.7143,0.4093,0.4818
+Phase 1 weighted,A2,ambiguous,ASR,1.0,0.3846,0.7692,0.7506,0.9537
+Phase 1 weighted,A3,ambiguous,SA,0.2,0.0952,0.2381,0.1329,0.2337
+Phase 1 weighted,A4,ambiguous,CLS,0.2,0.0952,0.1905,0.1182,0.3213
+Phase 1 weighted,A5,ambiguous,DA for low data,0.5,0.1471,0.2941,0.2605,0.4766
+Phase 1 weighted,T1,noisy,complx multi hop resoning over questoins,0.8,0.381,0.9048,0.6747,0.699
+Phase 1 weighted,T2,noisy,mental helth and emotinal suport chatbto,1.0,0.4762,0.8571,0.7464,0.9511
+Phase 1 weighted,T3,noisy,lagre langauge modles for transaltion promting,0.5,0.1667,0.4667,0.3409,0.3354
+Phase 1 weighted,T4,noisy,evalutaion of chatbot respones qualty,0.5,0.2083,0.5833,0.345,0.5387
+Phase 1 weighted,T5,noisy,contolable aspct based sumarization,0.8,0.3478,0.5652,0.5325,0.8669
+Phase 1 fusion (RRF),K1,keyword,low resource machine translation,0.7,0.2121,0.7576,0.6331,0.7624
+Phase 1 fusion (RRF),K2,keyword,biomedical clinical text,1.0,0.2381,0.7381,0.7865,0.9266
+Phase 1 fusion (RRF),K3,keyword,knowledge graph question answering,0.8,0.4,0.9,0.7056,0.7529
+Phase 1 fusion (RRF),K4,keyword,dialogue meeting summarization,0.9,0.3103,0.6897,0.67,0.9364
+Phase 1 fusion (RRF),K5,keyword,multimodal vision language models,0.9,0.2812,0.875,0.8466,0.8882
+Phase 1 fusion (RRF),N1,natural language,How can we measure whether an automatically generated summary is good?,0.4,0.1481,0.5556,0.3965,0.5271
+Phase 1 fusion (RRF),N2,natural language,Which question answering resources exist for languages other than English?,0.7,0.3182,0.8182,0.5684,0.7702
+Phase 1 fusion (RRF),N3,natural language,How do I build a chatbot that helps users complete tasks such as booking a hotel?,1.0,0.2778,0.6389,0.6844,0.9036
+Phase 1 fusion (RRF),N4,natural language,Can looking up external documents help a language model give better answers?,0.3,0.1,0.4,0.2448,0.33
+Phase 1 fusion (RRF),N5,natural language,How can we stop models from making up facts that are not in the source?,0.1,0.0435,0.3043,0.1314,0.0316
+Phase 1 fusion (RRF),A1,ambiguous,MT metrics,0.4,0.1905,0.7619,0.3782,0.4127
+Phase 1 fusion (RRF),A2,ambiguous,ASR,1.0,0.3846,0.7692,0.777,0.9537
+Phase 1 fusion (RRF),A3,ambiguous,SA,0.2,0.0952,0.2381,0.1245,0.2489
+Phase 1 fusion (RRF),A4,ambiguous,CLS,0.2,0.0952,0.1429,0.1103,0.3268
+Phase 1 fusion (RRF),A5,ambiguous,DA for low data,0.5,0.1471,0.3235,0.254,0.4696
+Phase 1 fusion (RRF),T1,noisy,complx multi hop resoning over questoins,0.9,0.4286,0.9048,0.6806,0.7914
+Phase 1 fusion (RRF),T2,noisy,mental helth and emotinal suport chatbto,1.0,0.4762,0.9048,0.7551,0.9477
+Phase 1 fusion (RRF),T3,noisy,lagre langauge modles for transaltion promting,0.5,0.1667,0.4667,0.3433,0.2437
+Phase 1 fusion (RRF),T4,noisy,evalutaion of chatbot respones qualty,0.5,0.2083,0.5833,0.3469,0.5313
+Phase 1 fusion (RRF),T5,noisy,contolable aspct based sumarization,0.8,0.3478,0.6087,0.5294,0.8669
+Feature average (no learning),K1,keyword,low resource machine translation,1.0,0.303,0.7576,0.795,0.9537
+Feature average (no learning),K2,keyword,biomedical clinical text,1.0,0.2381,0.7143,0.7681,1.0
+Feature average (no learning),K3,keyword,knowledge graph question answering,1.0,0.5,0.9,0.8238,0.9537
+Feature average (no learning),K4,keyword,dialogue meeting summarization,1.0,0.3448,0.8276,0.7684,1.0
+Feature average (no learning),K5,keyword,multimodal vision language models,1.0,0.3125,0.7812,0.7962,0.9576
+Feature average (no learning),N1,natural language,How can we measure whether an automatically generated summary is good?,0.7,0.2593,0.6667,0.4873,0.3826
+Feature average (no learning),N2,natural language,Which question answering resources exist for languages other than English?,0.7,0.3182,0.8182,0.6187,0.7846
+Feature average (no learning),N3,natural language,How do I build a chatbot that helps users complete tasks such as booking a hotel?,0.9,0.25,0.6667,0.6269,0.9364
+Feature average (no learning),N4,natural language,Can looking up external documents help a language model give better answers?,0.7,0.2333,0.3667,0.3661,0.7181
+Feature average (no learning),N5,natural language,How can we stop models from making up facts that are not in the source?,0.2,0.087,0.3478,0.1993,0.2985
+Feature average (no learning),A1,ambiguous,MT metrics,0.5,0.2381,0.6667,0.4886,0.6332
+Feature average (no learning),A2,ambiguous,ASR,1.0,0.3846,0.8462,0.8136,1.0
+Feature average (no learning),A3,ambiguous,SA,0.2,0.0952,0.2381,0.1683,0.3052
+Feature average (no learning),A4,ambiguous,CLS,0.2,0.0952,0.1905,0.1582,0.393
+Feature average (no learning),A5,ambiguous,DA for low data,0.4,0.1176,0.5,0.3623,0.5033
+Feature average (no learning),T1,noisy,complx multi hop resoning over questoins,1.0,0.4762,0.9048,0.8387,0.9069
+Feature average (no learning),T2,noisy,mental helth and emotinal suport chatbto,1.0,0.4762,0.8571,0.7696,0.9558
+Feature average (no learning),T3,noisy,lagre langauge modles for transaltion promting,0.9,0.3,0.8667,0.7243,0.7612
+Feature average (no learning),T4,noisy,evalutaion of chatbot respones qualty,0.6,0.25,0.5417,0.3803,0.5964
+Feature average (no learning),T5,noisy,contolable aspct based sumarization,0.7,0.3043,0.6522,0.5655,0.8007
+Logistic (pointwise),K1,keyword,low resource machine translation,0.8,0.2424,0.697,0.6592,0.8512
+Logistic (pointwise),K2,keyword,biomedical clinical text,1.0,0.2381,0.8095,0.8665,1.0
+Logistic (pointwise),K3,keyword,knowledge graph question answering,0.8,0.4,0.95,0.7255,0.7599
+Logistic (pointwise),K4,keyword,dialogue meeting summarization,0.9,0.3103,0.8621,0.7378,0.9364
+Logistic (pointwise),K5,keyword,multimodal vision language models,1.0,0.3125,0.9688,0.9262,1.0
+Logistic (pointwise),N1,natural language,How can we measure whether an automatically generated summary is good?,0.4,0.1481,0.7778,0.4626,0.4469
+Logistic (pointwise),N2,natural language,Which question answering resources exist for languages other than English?,0.6,0.2727,0.6364,0.4685,0.6759
+Logistic (pointwise),N3,natural language,How do I build a chatbot that helps users complete tasks such as booking a hotel?,1.0,0.2778,0.6667,0.6673,1.0
+Logistic (pointwise),N4,natural language,Can looking up external documents help a language model give better answers?,0.6,0.2,0.6,0.4353,0.6643
+Logistic (pointwise),N5,natural language,How can we stop models from making up facts that are not in the source?,0.2,0.087,0.3043,0.171,0.2337
+Logistic (pointwise),A1,ambiguous,MT metrics,0.6,0.2857,0.619,0.5037,0.6641
+Logistic (pointwise),A2,ambiguous,ASR,1.0,0.3846,0.9231,0.8428,1.0
+Logistic (pointwise),A3,ambiguous,SA,0.3,0.1429,0.381,0.1837,0.307
+Logistic (pointwise),A4,ambiguous,CLS,0.2,0.0952,0.2381,0.1753,0.393
+Logistic (pointwise),A5,ambiguous,DA for low data,0.4,0.1176,0.3824,0.2931,0.3815
+Logistic (pointwise),T1,noisy,complx multi hop resoning over questoins,0.9,0.4286,0.9524,0.8655,0.8243
+Logistic (pointwise),T2,noisy,mental helth and emotinal suport chatbto,1.0,0.4762,0.9048,0.837,0.9576
+Logistic (pointwise),T3,noisy,lagre langauge modles for transaltion promting,0.5,0.1667,0.6,0.4276,0.4296
+Logistic (pointwise),T4,noisy,evalutaion of chatbot respones qualty,0.6,0.25,0.5417,0.3388,0.4362
+Logistic (pointwise),T5,noisy,contolable aspct based sumarization,0.8,0.3478,0.5217,0.5352,0.863
+Boosted trees (pointwise),K1,keyword,low resource machine translation,1.0,0.303,0.7576,0.7854,0.9511
+Boosted trees (pointwise),K2,keyword,biomedical clinical text,1.0,0.2381,0.7857,0.8292,0.9477
+Boosted trees (pointwise),K3,keyword,knowledge graph question answering,1.0,0.5,0.95,0.846,0.9368
+Boosted trees (pointwise),K4,keyword,dialogue meeting summarization,1.0,0.3448,0.7931,0.759,1.0
+Boosted trees (pointwise),K5,keyword,multimodal vision language models,0.9,0.2812,0.9688,0.8943,0.9306
+Boosted trees (pointwise),N1,natural language,How can we measure whether an automatically generated summary is good?,0.7,0.2593,0.7778,0.5165,0.3983
+Boosted trees (pointwise),N2,natural language,Which question answering resources exist for languages other than English?,0.6,0.2727,0.7273,0.5427,0.6746
+Boosted trees (pointwise),N3,natural language,How do I build a chatbot that helps users complete tasks such as booking a hotel?,1.0,0.2778,0.6389,0.6815,0.9558
+Boosted trees (pointwise),N4,natural language,Can looking up external documents help a language model give better answers?,0.5,0.1667,0.4333,0.3361,0.5072
+Boosted trees (pointwise),N5,natural language,How can we stop models from making up facts that are not in the source?,0.2,0.087,0.5217,0.2051,0.2489
+Boosted trees (pointwise),A1,ambiguous,MT metrics,0.7,0.3333,0.6667,0.5166,0.7428
+Boosted trees (pointwise),A2,ambiguous,ASR,1.0,0.3846,0.7692,0.7652,1.0
+Boosted trees (pointwise),A3,ambiguous,SA,0.4,0.1905,0.3333,0.192,0.3527
+Boosted trees (pointwise),A4,ambiguous,CLS,0.2,0.0952,0.2381,0.1646,0.393
+Boosted trees (pointwise),A5,ambiguous,DA for low data,0.5,0.1471,0.4118,0.2836,0.4955
+Boosted trees (pointwise),T1,noisy,complx multi hop resoning over questoins,0.6,0.2857,0.8571,0.5939,0.6491
+Boosted trees (pointwise),T2,noisy,mental helth and emotinal suport chatbto,1.0,0.4762,0.7619,0.7486,0.9511
+Boosted trees (pointwise),T3,noisy,lagre langauge modles for transaltion promting,0.8,0.2667,0.7667,0.6662,0.799
+Boosted trees (pointwise),T4,noisy,evalutaion of chatbot respones qualty,0.4,0.1667,0.6667,0.32,0.4035
+Boosted trees (pointwise),T5,noisy,contolable aspct based sumarization,0.8,0.3478,0.6087,0.5352,0.8669
+Pairwise linear (final),K1,keyword,low resource machine translation,1.0,0.303,0.7273,0.7615,0.9537
+Pairwise linear (final),K2,keyword,biomedical clinical text,1.0,0.2381,0.8095,0.8623,1.0
+Pairwise linear (final),K3,keyword,knowledge graph question answering,0.9,0.45,0.95,0.7976,0.8391
+Pairwise linear (final),K4,keyword,dialogue meeting summarization,1.0,0.3448,0.7931,0.7802,1.0
+Pairwise linear (final),K5,keyword,multimodal vision language models,1.0,0.3125,0.875,0.876,1.0
+Pairwise linear (final),N1,natural language,How can we measure whether an automatically generated summary is good?,0.7,0.2593,0.7778,0.5176,0.5182
+Pairwise linear (final),N2,natural language,Which question answering resources exist for languages other than English?,0.7,0.3182,0.7727,0.5312,0.7543
+Pairwise linear (final),N3,natural language,How do I build a chatbot that helps users complete tasks such as booking a hotel?,1.0,0.2778,0.6944,0.6889,1.0
+Pairwise linear (final),N4,natural language,Can looking up external documents help a language model give better answers?,0.6,0.2,0.5333,0.4068,0.6969
+Pairwise linear (final),N5,natural language,How can we stop models from making up facts that are not in the source?,0.2,0.087,0.3913,0.1832,0.2489
+Pairwise linear (final),A1,ambiguous,MT metrics,0.8,0.381,0.619,0.5758,0.7696
+Pairwise linear (final),A2,ambiguous,ASR,1.0,0.3846,0.9231,0.8542,1.0
+Pairwise linear (final),A3,ambiguous,SA,0.2,0.0952,0.2857,0.1811,0.3052
+Pairwise linear (final),A4,ambiguous,CLS,0.2,0.0952,0.2381,0.1686,0.393
+Pairwise linear (final),A5,ambiguous,DA for low data,0.4,0.1176,0.4706,0.3543,0.4886
+Pairwise linear (final),T1,noisy,complx multi hop resoning over questoins,1.0,0.4762,0.9524,0.8843,0.8905
+Pairwise linear (final),T2,noisy,mental helth and emotinal suport chatbto,1.0,0.4762,0.9048,0.8335,0.9537
+Pairwise linear (final),T3,noisy,lagre langauge modles for transaltion promting,0.8,0.2667,0.7333,0.5827,0.7097
+Pairwise linear (final),T4,noisy,evalutaion of chatbot respones qualty,0.5,0.2083,0.5417,0.3555,0.458
+Pairwise linear (final),T5,noisy,contolable aspct based sumarization,0.8,0.3478,0.5652,0.5656,0.8219
